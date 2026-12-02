@@ -3,6 +3,7 @@ import copy
 import importlib.util
 import io
 import json
+import subprocess
 from pathlib import Path
 import tempfile
 import unittest
@@ -59,6 +60,78 @@ class CatalogTests(unittest.TestCase):
                  contextlib.redirect_stdout(io.StringIO()):
                 catalog.main()
             self.assertEqual(target.read_bytes(), before)
+
+
+class CatalogApiTests(unittest.TestCase):
+    def result(self, body, returncode=0):
+        return subprocess.CompletedProcess(
+            args=["gh", "api"], returncode=returncode,
+            stdout=json.dumps(body), stderr="request failed" if returncode else "")
+
+    def test_empty_repository_is_allowed_only_for_tree_scan(self):
+        result = self.result(
+            {"message": "Git Repository is empty.", "status": "409"}, 1)
+        with patch.object(catalog.subprocess, "run", return_value=result):
+            self.assertEqual(
+                catalog.api("repos/LIghtJUNction/empty/git/trees/main",
+                            allow_empty=True),
+                {"sha": None, "tree": [], "truncated": False})
+            with self.assertRaises(RuntimeError):
+                catalog.api("users/LIghtJUNction/repos")
+
+    def test_unrelated_api_failures_are_not_hidden(self):
+        errors = [
+            {"message": "Conflict", "status": "409"},
+            {"message": "Git Repository is empty.", "status": "403"},
+            {"message": "Not Found", "status": "404"},
+            ["unexpected response"],
+        ]
+        for error in errors:
+            with self.subTest(error=error):
+                with patch.object(catalog.subprocess, "run",
+                                  return_value=self.result(error, 1)):
+                    with self.assertRaises(RuntimeError):
+                        catalog.api("tree", allow_empty=True)
+        malformed = subprocess.CompletedProcess(
+            args=["gh", "api"], returncode=1, stdout="not JSON", stderr="offline")
+        with patch.object(catalog.subprocess, "run", return_value=malformed):
+            with self.assertRaises(RuntimeError):
+                catalog.api("tree", allow_empty=True)
+
+    def test_discovery_keeps_empty_and_populated_repositories(self):
+        repos = [dict(name=name, full_name=f"LIghtJUNction/{name}",
+                      default_branch="main", fork=False, private=False,
+                      description=None, archived=False)
+                 for name in ("empty", "populated")]
+        def respond(command, **kwargs):
+            endpoint = command[-1]
+            if endpoint.startswith("users/"):
+                return self.result(repos)
+            if "/empty/" in endpoint:
+                return self.result(
+                    {"message": "Git Repository is empty.", "status": "409"}, 1)
+            return self.result({"sha": "a" * 40, "truncated": False, "tree": [
+                {"type": "blob", "path": "example/SKILL.md"},
+                {"type": "tree", "path": "ignored/SKILL.md"},
+            ]})
+        with patch.object(catalog.subprocess, "run", side_effect=respond):
+            data = catalog.discover()
+        catalog.validate(data)
+        empty, populated = data["repositories"]
+        self.assertEqual(empty["repo"], "LIghtJUNction/empty")
+        self.assertIsNone(empty["sha"])
+        self.assertEqual(empty["paths"], [])
+        self.assertEqual(populated["sha"], "a" * 40)
+        self.assertEqual(populated["paths"], ["example/SKILL.md"])
+
+    def test_truncated_tree_still_rejects_refresh(self):
+        repo = dict(name="populated", full_name="LIghtJUNction/populated",
+                    default_branch="main", fork=False, private=False,
+                    description=None, archived=False)
+        with patch.object(catalog, "api", side_effect=[
+                [repo], {"sha": "a" * 40, "tree": [], "truncated": True}]):
+            with self.assertRaisesRegex(RuntimeError, "Incomplete tree"):
+                catalog.discover()
 
 
 if __name__ == "__main__":

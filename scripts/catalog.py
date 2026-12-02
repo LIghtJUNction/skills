@@ -16,11 +16,20 @@ OWNER = "LIghtJUNction"
 DATA = ROOT / "data/catalog.json"
 
 
-def api(endpoint):
+def api(endpoint, *, allow_empty=False):
     result = subprocess.run(
         ["gh", "api", endpoint], capture_output=True, text=True, timeout=90
     )
     if result.returncode:
+        if allow_empty:
+            try:
+                error = json.loads(result.stdout)
+            except json.JSONDecodeError:
+                error = None
+            if (isinstance(error, dict)
+                    and str(error.get("status")) == "409"
+                    and error.get("message") == "Git Repository is empty."):
+                return {"sha": None, "tree": [], "truncated": False}
         raise RuntimeError(f"GitHub request failed: {endpoint}\n{result.stderr}")
     return json.loads(result.stdout)
 
@@ -38,7 +47,10 @@ def discover():
 
     def scan(repo):
         branch = repo["default_branch"]
-        tree = api(f"repos/{repo['full_name']}/git/trees/{quote(branch, safe='')}?recursive=1")
+        tree = api(
+            f"repos/{repo['full_name']}/git/trees/{quote(branch, safe='')}?recursive=1",
+            allow_empty=True,
+        )
         if tree.get("truncated"):
             raise RuntimeError(f"Incomplete tree: {repo['full_name']}")
         paths = sorted(item["path"] for item in tree["tree"]
