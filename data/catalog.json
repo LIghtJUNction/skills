@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "checked_at": "2026-12-02T11:29:48.513136+00:00",
+  "checked_at": "2026-12-04T02:30:55.861339+00:00",
   "repositories": [
     {
       "repo": "LIghtJUNction/ace5-kernelsu-next-susfs",
@@ -246,7 +246,7 @@
       "branch": "main",
       "description": "Native Bilibili streaming studio in Rust with CLI, MCP, zuse automation and zgpui.",
       "archived": false,
-      "sha": "c14fdd3e163975b9fa407cedc1ba500a62586b4d",
+      "sha": "e5db171bbaffae72c43408c7f8188ac5ed941cec",
       "paths": [],
       "truncated": false
     },
@@ -276,7 +276,7 @@
       "branch": "main",
       "description": "Control Anything Engineering: control any software with code via two MCP tools (search + execute) and awaitable events",
       "archived": false,
-      "sha": "bea3aeb94d53de015709164bb246a1aacb41164e",
+      "sha": "9cfac48bc8b3ad3c70b6239fc8874f4de5fd80d7",
       "paths": [
         "skills/cae/SKILL.md"
       ],
@@ -751,7 +751,7 @@
       "branch": "main",
       "description": "自动更新的 GitHub 项目索引 · Searchable project directory",
       "archived": false,
-      "sha": "1a2b6589efd174f8dda7c9311fb27f98946984c1",
+      "sha": "1820cfde82dc48bab5d4ae863399ee711d23de0a",
       "paths": [],
       "truncated": false
     },
@@ -778,8 +778,13 @@
       "branch": "main",
       "description": "is a programmable, node-based AI workflow engine built for developers. It enables orchestrating complex AI coding and automation pipelines via code-defined graphs, featuring native CLI tools and full Model Context Protocol (MCP) support.",
       "archived": false,
-      "sha": "ba52a3cfdd234eeb0206d70d02e63c59aeb478c0",
-      "paths": [],
+      "sha": "7e42341c9c1f1f1e559be14a9b00ccdd0d842341",
+      "paths": [
+        "tests/fixtures/release_gate/workflows/text_plan/.agent/skills/lightflow-text-plan/SKILL.md",
+        "tests/fixtures/release_gate/workflows/text_prompt/.agent/skills/lightflow-text-prompt/SKILL.md",
+        "tests/fixtures/release_gate/workflows/text_result/.agent/skills/lightflow-text-result/SKILL.md",
+        "tests/fixtures/release_gate/workflows/text_to_image/.agent/skills/lightflow-text-to-image/SKILL.md"
+      ],
       "truncated": false
     },
     {
@@ -838,7 +843,7 @@
       "branch": "main",
       "description": "lightflow-std",
       "archived": false,
-      "sha": "0faf24be4823a9d2129e1d5a5ce7a4ab9546f668",
+      "sha": "4528deecd2c6781e19d84effed502d6fde83943f",
       "paths": [
         "workflows/control_if/.agent/skills/lightflow-control-if/SKILL.md",
         "workflows/control_merge/.agent/skills/lightflow-control-merge/SKILL.md",
@@ -899,7 +904,7 @@
       "branch": "main",
       "description": "An experiment",
       "archived": false,
-      "sha": "a9c4e5732b4ce9168875669de321104a3f4f278d",
+      "sha": "b085771593021fc29c1c38fde247cb8d22c409ce",
       "paths": [],
       "truncated": false
     },
@@ -933,20 +938,11 @@
       "truncated": false
     },
     {
-      "repo": "LIghtJUNction/magicbox",
-      "branch": "main",
-      "description": "Rust proxy core with TOML configuration, encrypted DNS and scoped TCP forwarding",
-      "archived": false,
-      "sha": "8f7365c604a11e99c0b0b3731be4381d0f3c3331",
-      "paths": [],
-      "truncated": false
-    },
-    {
       "repo": "LIghtJUNction/MagicMihomo",
       "branch": "main",
       "description": "MagicNet-mihomo",
       "archived": false,
-      "sha": "73c3f4900e3fe9da256d25f69b5a5bb920a408b9",
+      "sha": "d9d7c60cccd904aac0cf1c76f7cbe11bf288b748",
       "paths": [],
       "truncated": false
     },
@@ -955,7 +951,7 @@
       "branch": "main",
       "description": "Consciously set all groups to block",
       "archived": false,
-      "sha": "f092bb91d77f5b622c5f5cbdc67ba6e781e668ad",
+      "sha": "b55cf22c2778dc8dab04d380bfcea14f6f268604",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -971,7 +967,7 @@
       "branch": "main",
       "description": "MagicNet Android implementation source, pinned by the MagicNet recipe repository.",
       "archived": false,
-      "sha": "84e675410cbbcd8dc4dc280af506af3e419de0f0",
+      "sha": "465457bbb72e98abd9f0133beb189efb1d6161b5",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -979,15 +975,6 @@
         ".agents/skills/perfetto-sql/SKILL.md",
         ".agents/skills/perfetto-trace-analysis/SKILL.md"
       ],
-      "truncated": false
-    },
-    {
-      "repo": "LIghtJUNction/magicnet-astra-pro",
-      "branch": "main",
-      "description": "A small KAM Android proxy module with shell management and a native WebUI",
-      "archived": false,
-      "sha": "45c2c520f53896e616c02bfc2ea12733e4b46a7e",
-      "paths": [],
       "truncated": false
     },
     {
@@ -1109,7 +1096,7 @@
       "branch": "main",
       "description": "Unofficial MECHREVO Linux platform drivers, based on TUXEDO drivers, with stable upstream release sync",
       "archived": false,
-      "sha": "7ed5edd4e1380fb01fa6c5560d43ed158662ae15",
+      "sha": "4c279dd12b37f1b0a2fc30849b162157c1ba8f24",
       "paths": [
         "docs/skills/mechrevo-verification/SKILL.md"
       ],
@@ -1134,20 +1121,11 @@
       "truncated": false
     },
     {
-      "repo": "LIghtJUNction/nvdriver-firmware",
-      "branch": "main",
-      "description": "Versioned NVIDIA GSP firmware archives for nvdriver",
-      "archived": false,
-      "sha": "41b6050a0176657480e50130a2118bf51a8befcf",
-      "paths": [],
-      "truncated": false
-    },
-    {
       "repo": "LIghtJUNction/oh-my-ztty",
       "branch": "main",
       "description": "A lean, AI-native Linux terminal suite built on Project Z",
       "archived": false,
-      "sha": "d9214c87e5ab7bb557cf7e5c69512e4039bae9de",
+      "sha": "ce0537800b52c5b09a20e16d439101f581adb602",
       "paths": [],
       "truncated": false
     },
@@ -1187,7 +1165,7 @@
       "branch": "main",
       "description": "oxygen not included",
       "archived": false,
-      "sha": "aa012c3c1ed170d8bd42ca9ce551d0616120f472",
+      "sha": "76e0fccd1b5aac4651e5cbce609206015fa98dba",
       "paths": [
         ".agents/skills/bilibili-live-comments/SKILL.md",
         ".agents/skills/oni-dupe-status-check/SKILL.md",
@@ -1285,7 +1263,7 @@
       "branch": "main",
       "description": "Project Z coordinated source snapshots, dependency checks and integration workflows",
       "archived": false,
-      "sha": "6cac487ca4358976f7fb067c9ab672461b3598d1",
+      "sha": "cb9ac48daa6e8660552b00d6af70d5e26cef9533",
       "paths": [],
       "truncated": false
     },
@@ -1326,7 +1304,7 @@
       "branch": "main",
       "description": "Generated implementation for the RstrBot recipe project",
       "archived": false,
-      "sha": "e87b28cee818770dcffbb4d951c9d90feaf677fe",
+      "sha": "ea76cbd8cb1424d2b0bdf56f57e85de73f5ca3f3",
       "paths": [
         ".agents/skills/rstrbot-development/SKILL.md",
         ".agents/skills/rstrbot-plugin-development/SKILL.md"
@@ -1372,14 +1350,21 @@
       "truncated": false
     },
     {
+      "repo": "LIghtJUNction/ssharness",
+      "branch": "main",
+      "description": "Local MCP service for terminal sessions, command jobs, and development tools",
+      "archived": false,
+      "sha": "33fb8315b168357da164eeb2015bca6093c431d1",
+      "paths": [],
+      "truncated": false
+    },
+    {
       "repo": "LIghtJUNction/ssmcp",
       "branch": "main",
-      "description": "remote harness",
+      "description": "mcp ",
       "archived": false,
-      "sha": "a46ac4ad438c0a8cbef2e4152f74a9cdf0408e2c",
-      "paths": [
-        "skills/ssmcp/SKILL.md"
-      ],
+      "sha": "e10f34625abb44fd24991cd8067f993b05956ed6",
+      "paths": [],
       "truncated": false
     },
     {
@@ -1446,7 +1431,7 @@
       "branch": "main",
       "description": "RISE: recursive X and GitHub growth experiments, based on X open-source ranking code and honest quality measurement",
       "archived": false,
-      "sha": "4e46afffd53e09bd6f4b44efc64399d5b4b57bc1",
+      "sha": "53acf209f96da32b1c92e20150bc293496753741",
       "paths": [
         "SKILL.md"
       ],
@@ -1651,7 +1636,7 @@
       "branch": "main",
       "description": "A protocol-independent, caller-buffered AI call kernel for harness software.",
       "archived": false,
-      "sha": "d95df6835a514597fc79907eee4176e50744f96f",
+      "sha": "0ea83fb1d4f1189e5396f08baea3dcbd173de4b5",
       "paths": [],
       "truncated": false
     },
@@ -1714,7 +1699,7 @@
       "branch": "main",
       "description": "An extremely fast Python library for building command-line applications.",
       "archived": false,
-      "sha": "4c8944d2c9f60c78bb1b19f27f7e8cd299fddc39",
+      "sha": "3674e1ec89ab16b3950e7c9a42dba03d6008972e",
       "paths": [],
       "truncated": false
     },
@@ -1741,7 +1726,7 @@
       "branch": "main",
       "description": "A no_std Linux dotfiles manager built on Project Z",
       "archived": false,
-      "sha": "349e5524f55e5f594960c0696dc8318b69e762b7",
+      "sha": "eb25979b3daf0785b19021238505b376ae54d022",
       "paths": [],
       "truncated": false
     },
@@ -1804,7 +1789,7 @@
       "branch": "main",
       "description": null,
       "archived": false,
-      "sha": "1f7bdfdb42ff70be84afb67429e152766bf74eeb",
+      "sha": "38c16b2e5fd68160eae8e225cfda0614ea483297",
       "paths": [],
       "truncated": false
     },
@@ -1840,7 +1825,7 @@
       "branch": "main",
       "description": "Bounded no_std input-method core, native Linux event decoding and terminal codecs for Project Z",
       "archived": false,
-      "sha": "4069bc86d2533c666a16a9703e536d8f7e1d52e3",
+      "sha": "3fecedde5870cd1f831c7de1ec2031673f22c66c",
       "paths": [],
       "truncated": false
     },
@@ -1858,7 +1843,7 @@
       "branch": "main",
       "description": "A small native Minecraft launcher built on Project Z. XMCL feature parity is tracked explicitly.",
       "archived": false,
-      "sha": "659c0be01a6ac1c7bc39d66d9c1755d3d95d8350",
+      "sha": "7ffd73f2d459670e5b329c6aa90d2afde62d8a00",
       "paths": [],
       "truncated": false
     },
@@ -1867,7 +1852,7 @@
       "branch": "main",
       "description": null,
       "archived": false,
-      "sha": "28b3b0f6316bb5ec132c553418d75365c03ef09b",
+      "sha": "46c00477d7acc3366f58087dd6de3dc431c44791",
       "paths": [],
       "truncated": false
     },
@@ -1876,7 +1861,7 @@
       "branch": "main",
       "description": "Project Z pressure-aware Linux memory and swap manager. Rust, cgroup v2, zram, reversible system integration.",
       "archived": false,
-      "sha": "1fe8be50cd5be67f4590c96a99d337fa5cf7c6b2",
+      "sha": "5e0f1d0c36c714822a58d77603cf29987c2ad610",
       "paths": [],
       "truncated": false
     },
@@ -1894,7 +1879,7 @@
       "branch": "main",
       "description": null,
       "archived": false,
-      "sha": "a1a524ff9499415e83725904963c34919aba64db",
+      "sha": "d05767d64eb55a769aa412147b04208f9042b035",
       "paths": [],
       "truncated": false
     },
@@ -1912,7 +1897,7 @@
       "branch": "main",
       "description": "Native configuration framework for oh-my-ztty, deployed with zdot",
       "archived": false,
-      "sha": "6947a092eed4d0b989551970f6178d4cca59326b",
+      "sha": "a5194eb4eae85e6b98c5ad173f625cbaba2ff38b",
       "paths": [],
       "truncated": false
     },
@@ -1921,7 +1906,7 @@
       "branch": "main",
       "description": "Independent Rust async runtime with bounded tasks, timers and reproducible benchmarks",
       "archived": false,
-      "sha": "100ef1cd82f4ba5d0ae41ca130ce6c1bcf286c48",
+      "sha": "38ab43882fede2a905d2709353633eafff357735",
       "paths": [],
       "truncated": false
     },
@@ -1966,7 +1951,7 @@
       "branch": "main",
       "description": "Bounded no_std terminal screen, scrollback and VT protocol state",
       "archived": false,
-      "sha": "a815245a2477b5da9378c89739d9a010820a7125",
+      "sha": "204a62170e9251b62af605f0cc5831eaa3e82aeb",
       "paths": [],
       "truncated": false
     },
@@ -1984,7 +1969,7 @@
       "branch": "main",
       "description": "A lean no_std Rust terminal for Linux, built on Project Z.",
       "archived": false,
-      "sha": "3aae4b91a507b899328e4475e9f7075b6ddce7fe",
+      "sha": "560068a6eae3e9224a4bcca07937f8e5d24b77f9",
       "paths": [],
       "truncated": false
     },
@@ -2011,7 +1996,7 @@
       "branch": "main",
       "description": "Agent-native computer use shell and Rust library. Project Z: small core, native desktop control, MCP and human handoff.",
       "archived": false,
-      "sha": "b64f33f9973a2ee4df32db37ea5a8bff99746eb9",
+      "sha": "4fec4d91c82682ff2ec9033054951ed56550697f",
       "paths": [
         "skills/zuse-find-package/SKILL.md",
         "skills/zuse-publish-package/SKILL.md",
