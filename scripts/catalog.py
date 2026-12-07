@@ -125,9 +125,12 @@ def outputs(data):
     for group in highlights:
         sections.extend([f"### {group['title']}", ""])
         for item in group["items"]:
-            repo = by_name[item["repo"]]
+            repo = by_name.get(item["repo"])
             path = item["path"]
-            assert path in repo["paths"], (item["repo"], path)
+            if repo is None or path not in repo["paths"]:
+                sections.extend([f"#### {cell(item['name'])}（当前不可用）", "",
+                                 "本次公开仓库扫描未找到此技能入口，暂不提供安装命令。", ""])
+                continue
             status = "（已归档）" if repo["archived"] else ""
             sections.extend([f"#### [{cell(item['name'])}]({url(repo, path)}){status}", "",
                              item['description'], "", "```sh",

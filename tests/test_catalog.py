@@ -26,6 +26,26 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(catalog.install_command(repo, "docs/skills/demo/SKILL.md"),
                          "npx skills add https://github.com/LIghtJUNction/example/tree/main/docs/skills/demo")
 
+    def test_unavailable_highlights_have_no_install_link(self):
+        highlights = json.loads((catalog.ROOT / "data/highlights.json").read_text())
+        item = next(i for g in highlights for i in g["items"])
+        name = f"{catalog.OWNER}/{item['repo']}"
+        for missing_repo in (True, False):
+            with self.subTest(missing_repo=missing_repo):
+                data = copy.deepcopy(self.data)
+                if missing_repo:
+                    data["repositories"] = [
+                        r for r in data["repositories"] if r["repo"] != name]
+                else:
+                    repo = next(r for r in data["repositories"] if r["repo"] == name)
+                    repo["paths"].remove(item["path"])
+                readme = catalog.outputs(data)[catalog.ROOT / "README.md"]
+                heading = f"#### {catalog.cell(item['name'])}（当前不可用）"
+                self.assertIn(heading, readme)
+                section = readme.split(heading, 1)[1].split("####", 1)[0]
+                self.assertIn("本次公开仓库扫描未找到此技能入口", section)
+                self.assertNotIn("npx skills add", section)
+
     def test_invalid_catalog_rejected(self):
         for field, value in [("truncated", True), ("paths", ["../SKILL.md"])]:
             with self.subTest(field=field):
