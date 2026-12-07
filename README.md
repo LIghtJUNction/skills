@@ -92,13 +92,9 @@ npx skills add https://github.com/LIghtJUNction/markref/tree/main/skills/markref
 npx skills add LIghtJUNction/awesome-submit
 ```
 
-#### [x-quality-growth](https://github.com/LIghtJUNction/x-quality-growth/blob/main/SKILL.md)
+#### x-quality-growth（当前不可用）
 
-结合 X 开源推荐算法做内容和互动实验，记录结果。
-
-```sh
-npx skills add LIghtJUNction/x-quality-growth
-```
+本次公开仓库扫描未找到此技能入口，暂不提供安装命令。
 
 
 ### Linux 和缺氧
@@ -168,7 +164,7 @@ npx skills add LIghtJUNction/used-car-video-copywriting-skill --list
 ## 完整目录
 
 <!-- stats:start -->
-截至 2026-12-04（UTC），检查了 **169** 个公开非 Fork 仓库，其中 **52** 个仓库有技能，共 **447** 个 `SKILL.md` 文件入口。这是文件入口数量，未按名称或内容去重。汇总仓库本身不计入扫描。
+截至 2026-12-07（UTC），检查了 **169** 个公开非 Fork 仓库，其中 **51** 个仓库有技能，共 **446** 个 `SKILL.md` 文件入口。这是文件入口数量，未按名称或内容去重。汇总仓库本身不计入扫描。
 <!-- stats:end -->
 
 完整路径见 **[CATALOG.md](CATALOG.md)**，机器可读数据见 [data/catalog.json](data/catalog.json)。同名技能可能在多个项目里出现，目录保留来源，不把它们算成不同的原创技能。

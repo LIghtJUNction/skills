@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "checked_at": "2026-12-04T02:30:55.861339+00:00",
+  "checked_at": "2026-12-07T15:53:05.591251+00:00",
   "repositories": [
     {
       "repo": "LIghtJUNction/ace5-kernelsu-next-susfs",
@@ -188,7 +188,7 @@
     {
       "repo": "LIghtJUNction/asl-ksu",
       "branch": "main",
-      "description": "AndroidSubSystem4GNU/Linux",
+      "description": "AndroidSubSystem4Linux runs a GNU/Linux userspace on rooted arm64 Android with Termux and Rurima.",
       "archived": false,
       "sha": "d043364c8a764e74b3bb18d20cf0969c3f3b7e58",
       "paths": [],
@@ -244,7 +244,7 @@
     {
       "repo": "LIghtJUNction/bilibilive",
       "branch": "main",
-      "description": "Native Bilibili streaming studio in Rust with CLI, MCP, zuse automation and zgpui.",
+      "description": "Rust 哔哩哔哩直播控制台，提供原生桌面、CLI、MCP 和 zuse 脚本入口。",
       "archived": false,
       "sha": "e5db171bbaffae72c43408c7f8188ac5ed941cec",
       "paths": [],
@@ -307,9 +307,9 @@
     {
       "repo": "LIghtJUNction/coolapk-cli",
       "branch": "main",
-      "description": "Standalone Rust CLI for Coolapk — search, browse, authenticate and post with JSON output",
+      "description": "Rust command-line client for Coolapk (酷安). Search and browse content, sign in and publish posts with structured JSON output.",
       "archived": false,
-      "sha": "cf0dfcbf965a46df75a695143a5e3051ab8fbeff",
+      "sha": "fd8439957029aae9ddfecbeb0fec4c95c19ed875",
       "paths": [
         ".agents/skills/coolapk-post/SKILL.md",
         ".agents/skills/coolapk-search/SKILL.md",
@@ -487,15 +487,6 @@
       "truncated": false
     },
     {
-      "repo": "LIghtJUNction/dash.astrbot.men",
-      "branch": "main",
-      "description": "Astrbot Dashboard",
-      "archived": false,
-      "sha": "f033ad8fefbf8b2060367f18e315a7f9954829de",
-      "paths": [],
-      "truncated": false
-    },
-    {
       "repo": "LIghtJUNction/dessa",
       "branch": "main",
       "description": "dessa cli",
@@ -507,9 +498,9 @@
     {
       "repo": "LIghtJUNction/douyin",
       "branch": "main",
-      "description": "抖音非官方sdk/命令行工具",
+      "description": "Rust 抖音命令行工具（douyin-cli）：搜索作品、导出评论、下载媒体、离线分析，并提供 OpenAPI 客户端和 MCP 服务。",
       "archived": false,
-      "sha": "08d20f8d8409d0fe4eae3ad35acef1b2463b0caf",
+      "sha": "315964f8d23aa06362ff74eb973432942f839082",
       "paths": [
         ".agents/skills/douyin/SKILL.md"
       ],
@@ -655,7 +646,7 @@
     {
       "repo": "LIghtJUNction/geg",
       "branch": "main",
-      "description": "Geg Embeds Gemma — offline semantic grep for local code and text with EmbeddingGemma 2",
+      "description": "Offline semantic search for local code and text. A grep-style Rust CLI with on-device EmbeddingGemma inference and optional repository indexing.",
       "archived": false,
       "sha": "607b73734773b6bc31e209624e4e8004a9abfa3b",
       "paths": [
@@ -668,7 +659,7 @@
       "branch": "main",
       "description": "Human vs. AI Go, powered by WebMCP",
       "archived": false,
-      "sha": "58c978ecd1e406f621f47242d32a6e017fc83524",
+      "sha": "bc7cbe14cdc0fb67cbcf724ee9e30cc840541e17",
       "paths": [],
       "truncated": false
     },
@@ -749,9 +740,9 @@
     {
       "repo": "LIghtJUNction/index",
       "branch": "main",
-      "description": "自动更新的 GitHub 项目索引 · Searchable project directory",
+      "description": "LIghtJUNction 的开源项目目录 · Searchable GitHub project index for Rust, Linux, Android, AI and game modding.",
       "archived": false,
-      "sha": "1820cfde82dc48bab5d4ae863399ee711d23de0a",
+      "sha": "a04b06d673f183427f494451457d653c3f3a96e3",
       "paths": [],
       "truncated": false
     },
@@ -776,7 +767,7 @@
     {
       "repo": "LIghtJUNction/LightFlow",
       "branch": "main",
-      "description": "is a programmable, node-based AI workflow engine built for developers. It enables orchestrating complex AI coding and automation pipelines via code-defined graphs, featuring native CLI tools and full Model Context Protocol (MCP) support.",
+      "description": "Code-defined AI workflow engine with node graphs, a developer CLI and Model Context Protocol (MCP) integration.",
       "archived": false,
       "sha": "7e42341c9c1f1f1e559be14a9b00ccdd0d842341",
       "paths": [
@@ -888,7 +879,7 @@
       "branch": "main",
       "description": "I'M LIghtJUNction",
       "archived": false,
-      "sha": "4dbeca35f6c80ebd06a16eb1233de65dec580d06",
+      "sha": "fdea50f072777bef87f615ae77a92d8b9c2f785a",
       "paths": [
         ".agents/skills/agentmail-email/SKILL.md",
         ".agents/skills/lmm-best-service-page/SKILL.md",
@@ -940,16 +931,16 @@
     {
       "repo": "LIghtJUNction/MagicMihomo",
       "branch": "main",
-      "description": "MagicNet-mihomo",
+      "description": "面向 MagicNet 和 Android TUN 的 Mihomo 配置模板，包含 DNS 分流、规则集、节点分组和 Zashboard。",
       "archived": false,
-      "sha": "d9d7c60cccd904aac0cf1c76f7cbe11bf288b748",
+      "sha": "df681128569f0f2d71a3ed386ebf39aa53f3fae5",
       "paths": [],
       "truncated": false
     },
     {
       "repo": "LIghtJUNction/MagicNet",
       "branch": "main",
-      "description": "Consciously set all groups to block",
+      "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "archived": false,
       "sha": "b55cf22c2778dc8dab04d380bfcea14f6f268604",
       "paths": [
@@ -989,7 +980,7 @@
     {
       "repo": "LIghtJUNction/MagicNetRules",
       "branch": "main",
-      "description": "Maintained, deduplicated and optimized sing-box rule sets for MagicNet",
+      "description": "Reproducible sing-box rule sets for MagicNet, with compiled SRS archives and source manifests.",
       "archived": false,
       "sha": "e43602d5c1a7c7aebbea872d6768ffc1f427af5d",
       "paths": [],
@@ -1094,12 +1085,21 @@
     {
       "repo": "LIghtJUNction/mechrevo-drivers",
       "branch": "main",
-      "description": "Unofficial MECHREVO Linux platform drivers, based on TUXEDO drivers, with stable upstream release sync",
+      "description": "Community Linux DKMS drivers for MECHREVO (机械革命) laptops, based on TUXEDO drivers. See the model-by-model support table.",
       "archived": false,
-      "sha": "4c279dd12b37f1b0a2fc30849b162157c1ba8f24",
+      "sha": "dfef3f969d6b9c9d7f880a3ac676fcd55f20cfe8",
       "paths": [
         "docs/skills/mechrevo-verification/SKILL.md"
       ],
+      "truncated": false
+    },
+    {
+      "repo": "LIghtJUNction/meter",
+      "branch": "main",
+      "description": "Open-source account, OAuth, resource access, and traffic billing service for SSMCP",
+      "archived": false,
+      "sha": null,
+      "paths": [],
       "truncated": false
     },
     {
@@ -1116,16 +1116,16 @@
       "branch": "main",
       "description": "VLESS + Reality + Hysteria2 + XTLS-Vision/xhttp",
       "archived": false,
-      "sha": "4d7370f21d4fbf285c1cefec08949cabbce1d337",
+      "sha": "bb974ad88d9776cb57c1374b4b37c67c17621edc",
       "paths": [],
       "truncated": false
     },
     {
       "repo": "LIghtJUNction/oh-my-ztty",
       "branch": "main",
-      "description": "A lean, AI-native Linux terminal suite built on Project Z",
+      "description": "Linux terminal suite with ztty, the zrun shell, optional Zsh presets, dotfile management and AI integration.",
       "archived": false,
-      "sha": "ce0537800b52c5b09a20e16d439101f581adb602",
+      "sha": "3f30ba3055aa55fd35f816b5cdb25b4b10b66c85",
       "paths": [],
       "truncated": false
     },
@@ -1163,9 +1163,9 @@
     {
       "repo": "LIghtJUNction/OniMods",
       "branch": "main",
-      "description": "oxygen not included",
+      "description": "Token Not Included mods and developer tools: OniMcp, the onim modding CLI, multiplayer tooling and experimental simulation work.",
       "archived": false,
-      "sha": "76e0fccd1b5aac4651e5cbce609206015fa98dba",
+      "sha": "baa1cf9a2bb3c9202c2328d6300ed9cda2a7a561",
       "paths": [
         ".agents/skills/bilibili-live-comments/SKILL.md",
         ".agents/skills/oni-dupe-status-check/SKILL.md",
@@ -1187,6 +1187,15 @@
         ".agents/skills/oni-workshop-publish/SKILL.md",
         "oni-skills/SKILL.md"
       ],
+      "truncated": false
+    },
+    {
+      "repo": "LIghtJUNction/p2mcp",
+      "branch": "main",
+      "description": "Bridge AI harness API requests to an MCP client",
+      "archived": false,
+      "sha": "517fffc35ddb7fa96aa27d551f545288894433ef",
+      "paths": [],
       "truncated": false
     },
     {
@@ -1261,7 +1270,7 @@
     {
       "repo": "LIghtJUNction/project-z",
       "branch": "main",
-      "description": "Project Z coordinated source snapshots, dependency checks and integration workflows",
+      "description": "Project Z integration workspace for coordinating Rust libraries and native apps, auditing Git dependencies and tracking downstream impact.",
       "archived": false,
       "sha": "cb9ac48daa6e8660552b00d6af70d5e26cef9533",
       "paths": [],
@@ -1270,7 +1279,7 @@
     {
       "repo": "LIghtJUNction/project-z-site",
       "branch": "main",
-      "description": "Project Z — public project introduction and catalog.",
+      "description": "Searchable Project Z documentation for Rust libraries and native apps, with API guides, quickstarts and source links.",
       "archived": false,
       "sha": "03963fbb20e82d9f612290a1565382630027260a",
       "paths": [],
@@ -1353,7 +1362,7 @@
       "repo": "LIghtJUNction/ssharness",
       "branch": "main",
       "description": "Local MCP service for terminal sessions, command jobs, and development tools",
-      "archived": false,
+      "archived": true,
       "sha": "33fb8315b168357da164eeb2015bca6093c431d1",
       "paths": [],
       "truncated": false
@@ -1361,9 +1370,9 @@
     {
       "repo": "LIghtJUNction/ssmcp",
       "branch": "main",
-      "description": "mcp ",
+      "description": "Self-hosted MCP gateway and CLI for mounting MCP servers under URL prefixes and forwarding authenticated requests over HTTPS.",
       "archived": false,
-      "sha": "e10f34625abb44fd24991cd8067f993b05956ed6",
+      "sha": "ff3d86e1da94babe4cf81943f27aa3787f60e29a",
       "paths": [],
       "truncated": false
     },
@@ -1424,17 +1433,6 @@
       "archived": false,
       "sha": "6a79f3f59d80456d6930566fe7fe8687177ec209",
       "paths": [],
-      "truncated": false
-    },
-    {
-      "repo": "LIghtJUNction/x-quality-growth",
-      "branch": "main",
-      "description": "RISE: recursive X and GitHub growth experiments, based on X open-source ranking code and honest quality measurement",
-      "archived": false,
-      "sha": "53acf209f96da32b1c92e20150bc293496753741",
-      "paths": [
-        "SKILL.md"
-      ],
       "truncated": false
     },
     {
@@ -1706,7 +1704,7 @@
     {
       "repo": "LIghtJUNction/zconv",
       "branch": "main",
-      "description": "Microsecond-level AI Protocol Converter",
+      "description": "Allocation-free Rust library for converting AI API requests, responses and streaming SSE events across protocols.",
       "archived": false,
       "sha": "601df6b3e7a2005b91956ae7b0ef7f6adef0c450",
       "paths": [],
@@ -1841,7 +1839,7 @@
     {
       "repo": "LIghtJUNction/zmcl",
       "branch": "main",
-      "description": "A small native Minecraft launcher built on Project Z. XMCL feature parity is tracked explicitly.",
+      "description": "Native Minecraft Java launcher preview with instance management, Modrinth mods and modpacks, and Java runtime management.",
       "archived": false,
       "sha": "7ffd73f2d459670e5b329c6aa90d2afde62d8a00",
       "paths": [],
@@ -1859,7 +1857,7 @@
     {
       "repo": "LIghtJUNction/zmem",
       "branch": "main",
-      "description": "Project Z pressure-aware Linux memory and swap manager. Rust, cgroup v2, zram, reversible system integration.",
+      "description": "Linux memory pressure and swap manager for zram, disk swap, cgroup v2 and bounded background work.",
       "archived": false,
       "sha": "5e0f1d0c36c714822a58d77603cf29987c2ad610",
       "paths": [],
@@ -1879,7 +1877,7 @@
       "branch": "main",
       "description": null,
       "archived": false,
-      "sha": "d05767d64eb55a769aa412147b04208f9042b035",
+      "sha": "5fe87e679789ef95b2afcf0e8d73b3c16bb439eb",
       "paths": [],
       "truncated": false
     },
@@ -1958,18 +1956,18 @@
     {
       "repo": "LIghtJUNction/ztok",
       "branch": "main",
-      "description": "Archived lossless compression using a ranked Gemma 4 vocabulary and Zstandard",
-      "archived": true,
-      "sha": "20180e5c7637c88b029896f56cc2e7188bf2b874",
+      "description": "Lossless file compression using model token ranks and Zstandard.",
+      "archived": false,
+      "sha": "6861199ad2031f76b4a11d2334a9c9a6c1ffb378",
       "paths": [],
       "truncated": false
     },
     {
       "repo": "LIghtJUNction/ztty",
       "branch": "main",
-      "description": "A lean no_std Rust terminal for Linux, built on Project Z.",
+      "description": "Native terminal emulator for Linux. Linux sessions are accessible from the GUI, CLI and MCP.",
       "archived": false,
-      "sha": "560068a6eae3e9224a4bcca07937f8e5d24b77f9",
+      "sha": "6018d152b9195a4ebbfd4d89ee3b7e34b96b897f",
       "paths": [],
       "truncated": false
     },
@@ -1994,7 +1992,7 @@
     {
       "repo": "LIghtJUNction/zuse",
       "branch": "main",
-      "description": "Agent-native computer use shell and Rust library. Project Z: small core, native desktop control, MCP and human handoff.",
+      "description": "Programmable desktop automation for AI agents. A computer-use shell, Rust library and MCP server with window and browser backends.",
       "archived": false,
       "sha": "4fec4d91c82682ff2ec9033054951ed56550697f",
       "paths": [
