@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "checked_at": "2026-12-07T15:53:05.591251+00:00",
+  "checked_at": "2026-12-08T02:29:18.656598+00:00",
   "repositories": [
     {
       "repo": "LIghtJUNction/ace5-kernelsu-next-susfs",
@@ -78,6 +78,26 @@
       "archived": false,
       "sha": "87c32d53b8977af3f376b9d3489c2aada82637a1",
       "paths": [],
+      "truncated": false
+    },
+    {
+      "repo": "LIghtJUNction/algosynth",
+      "branch": "main",
+      "description": "Native exhaustive assembly synthesis, algorithm optimization, and automated theorem search with Lean verification",
+      "archived": false,
+      "sha": "874d46277da5eaab870e1170c4f529e3552cade0",
+      "paths": [],
+      "truncated": false
+    },
+    {
+      "repo": "LIghtJUNction/algosynth-skills",
+      "branch": "main",
+      "description": "Agent skill for AlgoSynth program synthesis, Lean proofs, and measured optimization",
+      "archived": false,
+      "sha": "2813a61d6ae016f3e347386dd5778e3688556409",
+      "paths": [
+        "skills/algosynth/SKILL.md"
+      ],
       "truncated": false
     },
     {
@@ -496,6 +516,15 @@
       "truncated": false
     },
     {
+      "repo": "LIghtJUNction/devrel",
+      "branch": "main",
+      "description": "Public GitHub account metadata with incremental collection and sparse JSON search; no scores or rankings.",
+      "archived": false,
+      "sha": "da6ee05b0607e7228742c27913112f08a5eaa8c2",
+      "paths": [],
+      "truncated": false
+    },
+    {
       "repo": "LIghtJUNction/douyin",
       "branch": "main",
       "description": "Rust 抖音命令行工具（douyin-cli）：搜索作品、导出评论、下载媒体、离线分析，并提供 OpenAPI 客户端和 MCP 服务。",
@@ -655,6 +684,24 @@
       "truncated": false
     },
     {
+      "repo": "LIghtJUNction/gitforum",
+      "branch": "main",
+      "description": "Lightweight Git-backed Markdown forum with a Go writer and static GitHub Pages reader",
+      "archived": false,
+      "sha": "ed45c2891880eba522a42f730dbee701f4b52d04",
+      "paths": [],
+      "truncated": false
+    },
+    {
+      "repo": "LIghtJUNction/gitstore",
+      "branch": "main",
+      "description": "Git-backed encrypted shops, one-use vouchers, files and recoverable fulfillment",
+      "archived": false,
+      "sha": "e6e798dab6575038a7cdbf63291677674365cfe0",
+      "paths": [],
+      "truncated": false
+    },
+    {
       "repo": "LIghtJUNction/go.lmm.best",
       "branch": "main",
       "description": "Human vs. AI Go, powered by WebMCP",
@@ -742,7 +789,7 @@
       "branch": "main",
       "description": "LIghtJUNction 的开源项目目录 · Searchable GitHub project index for Rust, Linux, Android, AI and game modding.",
       "archived": false,
-      "sha": "a04b06d673f183427f494451457d653c3f3a96e3",
+      "sha": "da6051e0b99b96dc157a961d34b4d1dfb1f2ccb2",
       "paths": [],
       "truncated": false
     },
@@ -933,7 +980,7 @@
       "branch": "main",
       "description": "面向 MagicNet 和 Android TUN 的 Mihomo 配置模板，包含 DNS 分流、规则集、节点分组和 Zashboard。",
       "archived": false,
-      "sha": "df681128569f0f2d71a3ed386ebf39aa53f3fae5",
+      "sha": "e0705f3c3dfc96bdf0a200a3cee3079a3dbfef14",
       "paths": [],
       "truncated": false
     },
@@ -942,7 +989,7 @@
       "branch": "main",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "archived": false,
-      "sha": "b55cf22c2778dc8dab04d380bfcea14f6f268604",
+      "sha": "0c9663ed2fb8ce4d00fa6dfaaa3b99314cf9fe29",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1098,7 +1145,7 @@
       "branch": "main",
       "description": "Open-source account, OAuth, resource access, and traffic billing service for SSMCP",
       "archived": false,
-      "sha": null,
+      "sha": "2026ce8d762b66b28ed31ecad4683e456781cdac",
       "paths": [],
       "truncated": false
     },
@@ -1121,11 +1168,36 @@
       "truncated": false
     },
     {
+      "repo": "LIghtJUNction/motion-skills",
+      "branch": "main",
+      "description": "Reusable motion design skills, editable templates, and a deterministic film studio.",
+      "archived": false,
+      "sha": "5e70df59dc8d72c845d4bb965232ba7a1eddb75d",
+      "paths": [
+        "skills/causal-scan-trace/SKILL.md",
+        "skills/cinematic-point-cloud/SKILL.md",
+        "skills/cursor-led-ui-demo/SKILL.md",
+        "skills/fable-promo/SKILL.md",
+        "skills/field-flow-overlay/SKILL.md",
+        "skills/github-video-embed/SKILL.md",
+        "skills/layered-mask-reveal/SKILL.md",
+        "skills/motion-skills/SKILL.md",
+        "skills/palette-led-montage/SKILL.md",
+        "skills/reactive-icon-field/SKILL.md",
+        "skills/semantic-atlas-camera/SKILL.md",
+        "skills/soft-type-reveals/SKILL.md",
+        "skills/spatial-interface-motion/SKILL.md",
+        "skills/subject-registered-overlays/SKILL.md",
+        "skills/synchronized-comparison/SKILL.md"
+      ],
+      "truncated": false
+    },
+    {
       "repo": "LIghtJUNction/oh-my-ztty",
       "branch": "main",
       "description": "Linux terminal suite with ztty, the zrun shell, optional Zsh presets, dotfile management and AI integration.",
       "archived": false,
-      "sha": "3f30ba3055aa55fd35f816b5cdb25b4b10b66c85",
+      "sha": "9e2bc6fb5a8780ebfe9f230cd6f206dece5a71ad",
       "paths": [],
       "truncated": false
     },
@@ -1372,7 +1444,7 @@
       "branch": "main",
       "description": "Self-hosted MCP gateway and CLI for mounting MCP servers under URL prefixes and forwarding authenticated requests over HTTPS.",
       "archived": false,
-      "sha": "ff3d86e1da94babe4cf81943f27aa3787f60e29a",
+      "sha": "6c2a7b41ec1bdfb1035ed7df84c2cc71631675aa",
       "paths": [],
       "truncated": false
     },
@@ -1967,7 +2039,7 @@
       "branch": "main",
       "description": "Native terminal emulator for Linux. Linux sessions are accessible from the GUI, CLI and MCP.",
       "archived": false,
-      "sha": "6018d152b9195a4ebbfd4d89ee3b7e34b96b897f",
+      "sha": "68c57846b696c244127ff8a137593d35d774b530",
       "paths": [],
       "truncated": false
     },
