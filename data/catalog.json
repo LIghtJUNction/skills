@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "checked_at": "2026-12-09T02:29:28.262968+00:00",
+  "checked_at": "2026-12-10T02:35:38.103244+00:00",
   "repositories": [
     {
       "repo": "LIghtJUNction/ace5-kernelsu-next-susfs",
@@ -520,7 +520,7 @@
       "branch": "main",
       "description": "Public GitHub account metadata with incremental collection and sparse JSON search; no scores or rankings.",
       "archived": false,
-      "sha": "457285a1c4b435bf885c2dc8fc43a23904cc1859",
+      "sha": "6358e8b5972deca56dcfbe4c153905e6393edfec",
       "paths": [],
       "truncated": false
     },
@@ -789,7 +789,7 @@
       "branch": "main",
       "description": "LIghtJUNction 的开源项目目录 · Searchable GitHub project index for Rust, Linux, Android, AI and game modding.",
       "archived": false,
-      "sha": "d95d09d0f2449103212bbc2136d75c321c4d7363",
+      "sha": "bd6dcc395490612445da0744601c3521148be7f1",
       "paths": [],
       "truncated": false
     },
@@ -980,7 +980,7 @@
       "branch": "main",
       "description": "面向 MagicNet 和 Android TUN 的 Mihomo 配置模板，包含 DNS 分流、规则集、节点分组和 Zashboard。",
       "archived": false,
-      "sha": "83898457846ac047b8a7f3503c055e72836f7bd4",
+      "sha": "034ae4128dc0e86e623b5a2923c35b14108ab5f7",
       "paths": [],
       "truncated": false
     },
@@ -989,7 +989,7 @@
       "branch": "main",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "archived": false,
-      "sha": "947f202532d952a909af156138e2fa5d0d812fc9",
+      "sha": "68d9dd9bd18bb9427401a5912f4166ec9ff2d39c",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1005,7 +1005,7 @@
       "branch": "main",
       "description": "MagicNet Android implementation source, pinned by the MagicNet recipe repository.",
       "archived": false,
-      "sha": "614a8feaeac41d8c1addc7604fbcdf08d6fd4fdc",
+      "sha": "faf48e5e18f9745c29c96b6d8b66cb29d5c3f1f0",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1134,7 +1134,7 @@
       "branch": "main",
       "description": "Community Linux DKMS drivers for MECHREVO (机械革命) laptops, based on TUXEDO drivers. See the model-by-model support table.",
       "archived": false,
-      "sha": "fa7f871225e2462a4aba2a782f3d66f3b5f3d11d",
+      "sha": "05dab6102f559427f901a7f3702e1d18a4b4154c",
       "paths": [
         "docs/skills/mechrevo-verification/SKILL.md"
       ],
@@ -1145,7 +1145,7 @@
       "branch": "main",
       "description": "Open-source account, OAuth, resource access, and traffic billing service for SSMCP",
       "archived": false,
-      "sha": "cc5942e31a23dbe5afed23089dd4520869e46330",
+      "sha": "9e4be156461933612e55101c566ee94212911b39",
       "paths": [],
       "truncated": false
     },
@@ -1172,7 +1172,7 @@
       "branch": "main",
       "description": "Reusable motion design skills, editable templates, and a deterministic film studio.",
       "archived": false,
-      "sha": "f32dcabea444acfecfd01d5b92a8ce2d9f818fd1",
+      "sha": "14428ad303bc0da7a24338133bfb0e5d25f38bc2",
       "paths": [
         "skills/abstract-field-sculpture/SKILL.md",
         "skills/adaptive-video-art/SKILL.md",
@@ -1226,7 +1226,7 @@
       "repo": "LIghtJUNction/oh-my-ztty",
       "branch": "main",
       "description": "Linux terminal suite with ztty, the zrun shell, optional Zsh presets, dotfile management and AI integration.",
-      "archived": false,
+      "archived": true,
       "sha": "9e2bc6fb5a8780ebfe9f230cd6f206dece5a71ad",
       "paths": [],
       "truncated": false
@@ -1474,7 +1474,7 @@
       "branch": "main",
       "description": "Self-hosted MCP gateway and CLI for mounting MCP servers under URL prefixes and forwarding authenticated requests over HTTPS.",
       "archived": false,
-      "sha": "77a034766e5bc95dcd2851fa98d037fba5ef1bac",
+      "sha": "5c39776ae2e1c8ccf34bd1e2bba26af65568534b",
       "paths": [],
       "truncated": false
     },
@@ -2069,7 +2069,7 @@
       "branch": "main",
       "description": "Native terminal emulator for Linux. Linux sessions are accessible from the GUI, CLI and MCP.",
       "archived": false,
-      "sha": "68c57846b696c244127ff8a137593d35d774b530",
+      "sha": "10740e94c95cb0d54f98ab59a0cbb0f0698ae15e",
       "paths": [],
       "truncated": false
     },
