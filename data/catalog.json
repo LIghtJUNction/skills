@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "checked_at": "2026-12-10T02:35:38.103244+00:00",
+  "checked_at": "2026-12-11T02:34:54.634214+00:00",
   "repositories": [
     {
       "repo": "LIghtJUNction/ace5-kernelsu-next-susfs",
@@ -520,7 +520,7 @@
       "branch": "main",
       "description": "Public GitHub account metadata with incremental collection and sparse JSON search; no scores or rankings.",
       "archived": false,
-      "sha": "6358e8b5972deca56dcfbe4c153905e6393edfec",
+      "sha": "27c56a357dff089e8a2093874ca518b55d82a159",
       "paths": [],
       "truncated": false
     },
@@ -688,7 +688,7 @@
       "branch": "main",
       "description": "Lightweight Git-backed Markdown forum with a Go writer and static GitHub Pages reader",
       "archived": false,
-      "sha": "ed45c2891880eba522a42f730dbee701f4b52d04",
+      "sha": "63e641aaf32e6ae2a4af14c221b7d7fa42aebc86",
       "paths": [],
       "truncated": false
     },
@@ -789,7 +789,7 @@
       "branch": "main",
       "description": "LIghtJUNction 的开源项目目录 · Searchable GitHub project index for Rust, Linux, Android, AI and game modding.",
       "archived": false,
-      "sha": "bd6dcc395490612445da0744601c3521148be7f1",
+      "sha": "ce29e0a65876d187f8a0ed9512e72d813bbdbf92",
       "paths": [],
       "truncated": false
     },
@@ -980,7 +980,7 @@
       "branch": "main",
       "description": "面向 MagicNet 和 Android TUN 的 Mihomo 配置模板，包含 DNS 分流、规则集、节点分组和 Zashboard。",
       "archived": false,
-      "sha": "034ae4128dc0e86e623b5a2923c35b14108ab5f7",
+      "sha": "586960b552bd50c084ca4ce4587c10d52d2aec93",
       "paths": [],
       "truncated": false
     },
@@ -989,7 +989,7 @@
       "branch": "main",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "archived": false,
-      "sha": "68d9dd9bd18bb9427401a5912f4166ec9ff2d39c",
+      "sha": "8cd91c63e541346ddc32ddabbbbd5f8065e9f506",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1005,7 +1005,7 @@
       "branch": "main",
       "description": "MagicNet Android implementation source, pinned by the MagicNet recipe repository.",
       "archived": false,
-      "sha": "faf48e5e18f9745c29c96b6d8b66cb29d5c3f1f0",
+      "sha": "d755c203d73c432c7e97194b9d1e23650e2b82ed",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1056,7 +1056,7 @@
       "branch": "main",
       "description": "Reversible, agent-directed context folding for Magpie with cache-aware cost guards",
       "archived": false,
-      "sha": "cf571b9733f7ac68d5233db6d37b828d8350e893",
+      "sha": "3a3fca102b70569472dcfb420eba352454bb4ca4",
       "paths": [
         ".agents/skills/context-folding/SKILL.md",
         "context-folding/skills/context-folding/SKILL.md",
@@ -1134,7 +1134,7 @@
       "branch": "main",
       "description": "Community Linux DKMS drivers for MECHREVO (机械革命) laptops, based on TUXEDO drivers. See the model-by-model support table.",
       "archived": false,
-      "sha": "05dab6102f559427f901a7f3702e1d18a4b4154c",
+      "sha": "bec23e9dce6fa3cc35b4d1b21fca370bc490b636",
       "paths": [
         "docs/skills/mechrevo-verification/SKILL.md"
       ],
@@ -1145,7 +1145,7 @@
       "branch": "main",
       "description": "Open-source account, OAuth, resource access, and traffic billing service for SSMCP",
       "archived": false,
-      "sha": "9e4be156461933612e55101c566ee94212911b39",
+      "sha": "b70f53ed71a4315b576884356f1e2cfbd1ccf08a",
       "paths": [],
       "truncated": false
     },
@@ -1172,7 +1172,7 @@
       "branch": "main",
       "description": "Reusable motion design skills, editable templates, and a deterministic film studio.",
       "archived": false,
-      "sha": "14428ad303bc0da7a24338133bfb0e5d25f38bc2",
+      "sha": "b81342c25c5c148c5063b625de12c23b07fa37b9",
       "paths": [
         "skills/abstract-field-sculpture/SKILL.md",
         "skills/adaptive-video-art/SKILL.md",
@@ -1474,7 +1474,7 @@
       "branch": "main",
       "description": "Self-hosted MCP gateway and CLI for mounting MCP servers under URL prefixes and forwarding authenticated requests over HTTPS.",
       "archived": false,
-      "sha": "5c39776ae2e1c8ccf34bd1e2bba26af65568534b",
+      "sha": "b0a0ad65293bbdf0b8c02177a78a6c3dfdb36efd",
       "paths": [],
       "truncated": false
     },
@@ -1484,6 +1484,24 @@
       "description": "Editable JavaScript helper tools for SSMCP code mode",
       "archived": false,
       "sha": "95f9759aeeef42b7f09fdc9dfe4bab398694331f",
+      "paths": [],
+      "truncated": false
+    },
+    {
+      "repo": "LIghtJUNction/ssmcp-win",
+      "branch": "main",
+      "description": "Windows desktop client for SSMCP with a bundled CLI",
+      "archived": false,
+      "sha": "dc25f67629e230946aa473e0dbe9732f73ad03e8",
+      "paths": [],
+      "truncated": false
+    },
+    {
+      "repo": "LIghtJUNction/ssmcp-worker",
+      "branch": "main",
+      "description": "Self-host a private SSMCP receiver on Cloudflare Workers",
+      "archived": false,
+      "sha": "abaeaea967c2de11dd61b2d5108f53bdf9305cfc",
       "paths": [],
       "truncated": false
     },
@@ -1754,7 +1772,7 @@
       "branch": "main",
       "description": "A lightweight Omarchy front end for the zcalld local AI gateway",
       "archived": false,
-      "sha": "7db52e74ceb6c9d398791406e01265eecc127f87",
+      "sha": "6b480768bff5a63e58d8df468583d07aceb1af92",
       "paths": [],
       "truncated": false
     },
@@ -2069,7 +2087,7 @@
       "branch": "main",
       "description": "Native terminal emulator for Linux. Linux sessions are accessible from the GUI, CLI and MCP.",
       "archived": false,
-      "sha": "10740e94c95cb0d54f98ab59a0cbb0f0698ae15e",
+      "sha": "29e176b21edd15cf85dc020eb0ff0c8e1d244ebe",
       "paths": [],
       "truncated": false
     },
