@@ -1,5 +1,9 @@
 # 我的 Agent 技能
 
+<!-- readmeter:views -->
+![README](https://github.com/LIghtJUNction/gh-readmeter/releases/download/portfolio-readmeters/repo-1442839943.gif)![README views (estimated)](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FLIghtJUNction%2Fgh-readmeter%2Freleases%2Fassets%2F872101881&query=%24.download_count&label=README%20%E6%9F%A5%E7%9C%8B%E6%AC%A1%E6%95%B0%EF%BC%88%E4%BC%B0%E7%AE%97%EF%BC%89&style=flat-square&labelColor=24292f&color=087f70)
+<!-- /readmeter:views -->
+
 我发布在 GitHub 上的技能，放在这里方便找。做图、写代码、查资料、折腾 Linux，还有《缺氧》。
 
 这里是目录。技能文件、脚本和示例留在各自仓库，点链接就能看。
