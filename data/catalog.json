@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "checked_at": "2026-12-11T02:34:54.634214+00:00",
+  "checked_at": "2026-12-12T02:33:08.094505+00:00",
   "repositories": [
     {
       "repo": "LIghtJUNction/ace5-kernelsu-next-susfs",
@@ -520,7 +520,7 @@
       "branch": "main",
       "description": "Public GitHub account metadata with incremental collection and sparse JSON search; no scores or rankings.",
       "archived": false,
-      "sha": "27c56a357dff089e8a2093874ca518b55d82a159",
+      "sha": "609adf2ce72a9bd7d88d15024993c49dd460c8dd",
       "paths": [],
       "truncated": false
     },
@@ -688,7 +688,7 @@
       "branch": "main",
       "description": "Lightweight Git-backed Markdown forum with a Go writer and static GitHub Pages reader",
       "archived": false,
-      "sha": "63e641aaf32e6ae2a4af14c221b7d7fa42aebc86",
+      "sha": "d3cb809f097cfc14f9120f9feb6eda457a744735",
       "paths": [],
       "truncated": false
     },
@@ -789,7 +789,7 @@
       "branch": "main",
       "description": "LIghtJUNction 的开源项目目录 · Searchable GitHub project index for Rust, Linux, Android, AI and game modding.",
       "archived": false,
-      "sha": "ce29e0a65876d187f8a0ed9512e72d813bbdbf92",
+      "sha": "bdd40205d69fb3665a6c0926cb189642fe7b3ad9",
       "paths": [],
       "truncated": false
     },
@@ -980,7 +980,7 @@
       "branch": "main",
       "description": "面向 MagicNet 和 Android TUN 的 Mihomo 配置模板，包含 DNS 分流、规则集、节点分组和 Zashboard。",
       "archived": false,
-      "sha": "586960b552bd50c084ca4ce4587c10d52d2aec93",
+      "sha": "ef9fb532ca5226573249cd6aa4aa03de2fc0e87e",
       "paths": [],
       "truncated": false
     },
@@ -989,7 +989,7 @@
       "branch": "main",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "archived": false,
-      "sha": "8cd91c63e541346ddc32ddabbbbd5f8065e9f506",
+      "sha": "d547a2836bb2242fa362a357d3b55de0cb6a6a8f",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1005,7 +1005,7 @@
       "branch": "main",
       "description": "MagicNet Android implementation source, pinned by the MagicNet recipe repository.",
       "archived": false,
-      "sha": "d755c203d73c432c7e97194b9d1e23650e2b82ed",
+      "sha": "b133830aa4150e0135a555abdd0392c44404b8d0",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1038,7 +1038,7 @@
       "branch": "main",
       "description": "MagicNet x sing-box",
       "archived": false,
-      "sha": "f9c8495f3ad73d8297fc24eff95970ec8de0e20d",
+      "sha": "4c0fbdec48a623bcca8219c6c118191ef537a5ef",
       "paths": [],
       "truncated": false
     },
@@ -1163,7 +1163,7 @@
       "branch": "main",
       "description": "VLESS + Reality + Hysteria2 + XTLS-Vision/xhttp",
       "archived": false,
-      "sha": "bb974ad88d9776cb57c1374b4b37c67c17621edc",
+      "sha": "7e577e7cbef4cb2f47c75490f567245076ec608b",
       "paths": [],
       "truncated": false
     },
@@ -1172,7 +1172,7 @@
       "branch": "main",
       "description": "Reusable motion design skills, editable templates, and a deterministic film studio.",
       "archived": false,
-      "sha": "b81342c25c5c148c5063b625de12c23b07fa37b9",
+      "sha": "01893dd930808b773d7b02d89dfb0c82c549bb24",
       "paths": [
         "skills/abstract-field-sculpture/SKILL.md",
         "skills/adaptive-video-art/SKILL.md",
@@ -1267,7 +1267,7 @@
       "branch": "main",
       "description": "Token Not Included mods and developer tools: OniMcp, the onim modding CLI, multiplayer tooling and experimental simulation work.",
       "archived": false,
-      "sha": "baa1cf9a2bb3c9202c2328d6300ed9cda2a7a561",
+      "sha": "01c5003f0eb9b584577f6cc591a45589fd74b973",
       "paths": [
         ".agents/skills/bilibili-live-comments/SKILL.md",
         ".agents/skills/oni-dupe-status-check/SKILL.md",
@@ -1397,6 +1397,15 @@
       "truncated": false
     },
     {
+      "repo": "LIghtJUNction/RecentsLab",
+      "branch": "main",
+      "description": "Independent Android Recents / Quickstep adapter lab. Read-only ColorOS diagnostics and snapshot-only AOSP experiments.",
+      "archived": true,
+      "sha": "a106b09e0199e79edaea156e27d9aefa4c827197",
+      "paths": [],
+      "truncated": false
+    },
+    {
       "repo": "LIghtJUNction/RstrBot",
       "branch": "main",
       "description": null,
@@ -1474,7 +1483,7 @@
       "branch": "main",
       "description": "Self-hosted MCP gateway and CLI for mounting MCP servers under URL prefixes and forwarding authenticated requests over HTTPS.",
       "archived": false,
-      "sha": "b0a0ad65293bbdf0b8c02177a78a6c3dfdb36efd",
+      "sha": "e4288987fc286cade675a931d9223626de1cd914",
       "paths": [],
       "truncated": false
     },
@@ -1501,7 +1510,7 @@
       "branch": "main",
       "description": "Self-host a private SSMCP receiver on Cloudflare Workers",
       "archived": false,
-      "sha": "abaeaea967c2de11dd61b2d5108f53bdf9305cfc",
+      "sha": "7a8ca98f34b08d04662bd78130c75560fd4b5359",
       "paths": [],
       "truncated": false
     },
@@ -1997,7 +2006,7 @@
       "branch": "main",
       "description": null,
       "archived": false,
-      "sha": "5fe87e679789ef95b2afcf0e8d73b3c16bb439eb",
+      "sha": "0a3caa31bb469cab5ae4a4f49aa3996393baa459",
       "paths": [],
       "truncated": false
     },
@@ -2024,7 +2033,7 @@
       "branch": "main",
       "description": "Independent Rust async runtime with bounded tasks, timers and reproducible benchmarks",
       "archived": false,
-      "sha": "38ab43882fede2a905d2709353633eafff357735",
+      "sha": "65ae9e397680eb01297ce71099671ef58f98a7ad",
       "paths": [],
       "truncated": false
     },
@@ -2078,7 +2087,7 @@
       "branch": "main",
       "description": "Lossless file compression using model token ranks and Zstandard.",
       "archived": false,
-      "sha": "6861199ad2031f76b4a11d2334a9c9a6c1ffb378",
+      "sha": "ca57b876c42a68a99fe46d9c7fcb1422112bf6fe",
       "paths": [],
       "truncated": false
     },
@@ -2087,7 +2096,7 @@
       "branch": "main",
       "description": "Native terminal emulator for Linux. Linux sessions are accessible from the GUI, CLI and MCP.",
       "archived": false,
-      "sha": "29e176b21edd15cf85dc020eb0ff0c8e1d244ebe",
+      "sha": "06fcf386baae2772fb5682ab3965b6dada2c0da3",
       "paths": [],
       "truncated": false
     },
