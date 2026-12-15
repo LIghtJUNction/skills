@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "checked_at": "2026-12-14T02:35:41.479943+00:00",
+  "checked_at": "2026-12-15T02:34:04.960378+00:00",
   "repositories": [
     {
       "repo": "LIghtJUNction/ace5-kernelsu-next-susfs",
@@ -136,7 +136,7 @@
       "branch": "main",
       "description": "Android MCP host with on-device controls, accessibility tools and opt-in APK plugins",
       "archived": false,
-      "sha": "b73168a6af3a2ce02a95da1fe17335fd7d8acf44",
+      "sha": "8d583d21d926c72330d67d90cf2c85d32e2bb114",
       "paths": [],
       "truncated": false
     },
@@ -538,7 +538,7 @@
       "branch": "main",
       "description": "Public GitHub account metadata with incremental collection and sparse JSON search; no scores or rankings.",
       "archived": false,
-      "sha": "e1867e4dd89524e1dfe3192b9171f110aa904444",
+      "sha": "30c8348e100efb27be48280c489e74869dad261f",
       "paths": [],
       "truncated": false
     },
@@ -810,7 +810,7 @@
       "branch": "main",
       "description": "LIghtJUNction 的开源项目目录 · Searchable GitHub project index for Rust, Linux, Android, AI and game modding.",
       "archived": false,
-      "sha": "97d9ac8afdf0f2bca35555ef014fa921a833643f",
+      "sha": "eceb0f988e77a8212dc4b7d1fdac3736adfadcad",
       "paths": [],
       "truncated": false
     },
@@ -947,7 +947,7 @@
       "branch": "main",
       "description": "I'M LIghtJUNction",
       "archived": false,
-      "sha": "990de402d6ef0069b5bc1a46f1e68d5fe249a650",
+      "sha": "422be416ebd1f50fd3e9e09816c834a65fa67ef0",
       "paths": [
         ".agents/skills/agentmail-email/SKILL.md",
         ".agents/skills/lmm-best-service-page/SKILL.md",
@@ -1184,7 +1184,7 @@
       "branch": "main",
       "description": "Reusable motion design skills, editable templates, and a deterministic film studio.",
       "archived": false,
-      "sha": "c9d4a809dcf66f83d90585d9687de78d770e7aaa",
+      "sha": "0610f8d9932094dd8eef5900cf02253c09db2e42",
       "paths": [
         "skills/abstract-field-sculpture/SKILL.md",
         "skills/adaptive-video-art/SKILL.md",
@@ -1495,7 +1495,7 @@
       "branch": "main",
       "description": "Self-hostable Model Context Protocol (MCP) gateway and CLI for sharing selected files, commands and local MCP services across devices, with LAN file transfers and relay fallback.",
       "archived": false,
-      "sha": "e28bce5c3fd1aa2090e63c2f2e4ce9214de328c9",
+      "sha": "5dd0233eecf00e4317352674169a166da74c10ab",
       "paths": [],
       "truncated": false
     },
