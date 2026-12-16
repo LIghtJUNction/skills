@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "checked_at": "2026-12-15T02:34:04.960378+00:00",
+  "checked_at": "2026-12-16T02:26:08.510838+00:00",
   "repositories": [
     {
       "repo": "LIghtJUNction/ace5-kernelsu-next-susfs",
@@ -538,7 +538,7 @@
       "branch": "main",
       "description": "Public GitHub account metadata with incremental collection and sparse JSON search; no scores or rankings.",
       "archived": false,
-      "sha": "30c8348e100efb27be48280c489e74869dad261f",
+      "sha": "65cfa74ecf8b95491764dab99a724730e1fedf9b",
       "paths": [],
       "truncated": false
     },
@@ -718,7 +718,7 @@
       "branch": "main",
       "description": "Lightweight Git-backed Markdown forum with a Go writer and static GitHub Pages reader",
       "archived": false,
-      "sha": "acce12a22944a8b75d7e9a3ab5f07c57fed07d33",
+      "sha": "82072d7d966d2b301ce33614bf234858aecd8ed1",
       "paths": [],
       "truncated": false
     },
@@ -810,7 +810,7 @@
       "branch": "main",
       "description": "LIghtJUNction 的开源项目目录 · Searchable GitHub project index for Rust, Linux, Android, AI and game modding.",
       "archived": false,
-      "sha": "eceb0f988e77a8212dc4b7d1fdac3736adfadcad",
+      "sha": "ec6bbef50fce3343f0edfde975c32a251ec4673e",
       "paths": [],
       "truncated": false
     },
@@ -1184,7 +1184,7 @@
       "branch": "main",
       "description": "Reusable motion design skills, editable templates, and a deterministic film studio.",
       "archived": false,
-      "sha": "0610f8d9932094dd8eef5900cf02253c09db2e42",
+      "sha": "29fd385b2052416bad19b30cc9f88d4431d20ef1",
       "paths": [
         "skills/abstract-field-sculpture/SKILL.md",
         "skills/adaptive-video-art/SKILL.md",
@@ -1418,6 +1418,15 @@
       "truncated": false
     },
     {
+      "repo": "LIghtJUNction/Retina",
+      "branch": "main",
+      "description": "回望 · 200 万个体的群体智能艺术实验。Rust / wgpu / WGSL · Interactive WebGPU colony",
+      "archived": false,
+      "sha": "8a366fe15fc35df4f10769f9bba0062f4c6626a6",
+      "paths": [],
+      "truncated": false
+    },
+    {
       "repo": "LIghtJUNction/RstrBot",
       "branch": "main",
       "description": null,
@@ -1495,7 +1504,7 @@
       "branch": "main",
       "description": "Self-hostable Model Context Protocol (MCP) gateway and CLI for sharing selected files, commands and local MCP services across devices, with LAN file transfers and relay fallback.",
       "archived": false,
-      "sha": "5dd0233eecf00e4317352674169a166da74c10ab",
+      "sha": "cf00e60b608905979a615219db15408d2ae9d302",
       "paths": [],
       "truncated": false
     },
