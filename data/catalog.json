@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "checked_at": "2026-12-16T02:26:08.510838+00:00",
+  "checked_at": "2026-12-17T02:26:29.669674+00:00",
   "repositories": [
     {
       "repo": "LIghtJUNction/ace5-kernelsu-next-susfs",
@@ -136,7 +136,7 @@
       "branch": "main",
       "description": "Android MCP host with on-device controls, accessibility tools and opt-in APK plugins",
       "archived": false,
-      "sha": "8d583d21d926c72330d67d90cf2c85d32e2bb114",
+      "sha": "f5ee6db7e042827fb0bb263b68434a07d787f05d",
       "paths": [],
       "truncated": false
     },
@@ -538,7 +538,7 @@
       "branch": "main",
       "description": "Public GitHub account metadata with incremental collection and sparse JSON search; no scores or rankings.",
       "archived": false,
-      "sha": "65cfa74ecf8b95491764dab99a724730e1fedf9b",
+      "sha": "86e1f794f91e3146678ca20cd47ac9a8ec605a41",
       "paths": [],
       "truncated": false
     },
@@ -810,7 +810,7 @@
       "branch": "main",
       "description": "LIghtJUNction 的开源项目目录 · Searchable GitHub project index for Rust, Linux, Android, AI and game modding.",
       "archived": false,
-      "sha": "ec6bbef50fce3343f0edfde975c32a251ec4673e",
+      "sha": "8008a8471c71843f24b10047954090a991f0f3c7",
       "paths": [],
       "truncated": false
     },
@@ -1010,7 +1010,7 @@
       "branch": "main",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "archived": false,
-      "sha": "5d23b356d561d10d34788f46b6fdf79b860fb067",
+      "sha": "9103d47a705110f8fde6e1297d9bb502804dbe22",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1026,7 +1026,7 @@
       "branch": "main",
       "description": "MagicNet Android implementation source, pinned by the MagicNet recipe repository.",
       "archived": false,
-      "sha": "3c130ea5393b71a5e601aa85919f3ab7b6081ee8",
+      "sha": "5f72671b86e5992490a73b20cc3640733c3ee76b",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1184,7 +1184,7 @@
       "branch": "main",
       "description": "Reusable motion design skills, editable templates, and a deterministic film studio.",
       "archived": false,
-      "sha": "29fd385b2052416bad19b30cc9f88d4431d20ef1",
+      "sha": "06620b0a05878bf83d5b832cc322a08413435a2b",
       "paths": [
         "skills/abstract-field-sculpture/SKILL.md",
         "skills/adaptive-video-art/SKILL.md",
@@ -1373,6 +1373,15 @@
       "truncated": false
     },
     {
+      "repo": "LIghtJUNction/pixel-mnist",
+      "branch": "main",
+      "description": "把 7,840 个权重写进视频的可见像素。逐帧还原、手写测试、从零训练 MNIST · 3-bit prototype classifier in video pixels.",
+      "archived": false,
+      "sha": "998ab8b9c6a542cdb96108fa9a4566441be5a147",
+      "paths": [],
+      "truncated": false
+    },
+    {
       "repo": "LIghtJUNction/project-bees",
       "branch": "main",
       "description": "Best-Effort Extent-Same, a btrfs dedupe agent",
@@ -1504,7 +1513,7 @@
       "branch": "main",
       "description": "Self-hostable Model Context Protocol (MCP) gateway and CLI for sharing selected files, commands and local MCP services across devices, with LAN file transfers and relay fallback.",
       "archived": false,
-      "sha": "cf00e60b608905979a615219db15408d2ae9d302",
+      "sha": "4a0a6748e57c06aa708b7b5bebbeb435e19ced87",
       "paths": [],
       "truncated": false
     },
@@ -1562,6 +1571,15 @@
       "description": "A cinematic Minecraft Java shader pack for Iris with an OptiFine-compatible layout.",
       "archived": false,
       "sha": "ec94c434c491cc2ea31db642568399f55a2ee596",
+      "paths": [],
+      "truncated": false
+    },
+    {
+      "repo": "LIghtJUNction/video-shell",
+      "branch": "main",
+      "description": "Memory-first video editing for agents. Cut, pipe RGB frames, undo, and export from a scriptable shell.",
+      "archived": false,
+      "sha": "d2d1b41094118d4d789df144b60f17a3d0862501",
       "paths": [],
       "truncated": false
     },
