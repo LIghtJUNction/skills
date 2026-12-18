@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "checked_at": "2026-12-17T02:26:29.669674+00:00",
+  "checked_at": "2026-12-18T02:27:15.788894+00:00",
   "repositories": [
     {
       "repo": "LIghtJUNction/ace5-kernelsu-next-susfs",
@@ -136,7 +136,7 @@
       "branch": "main",
       "description": "Android MCP host with on-device controls, accessibility tools and opt-in APK plugins",
       "archived": false,
-      "sha": "f5ee6db7e042827fb0bb263b68434a07d787f05d",
+      "sha": "b53bf42193fb855509b2fa915f44a705915025d5",
       "paths": [],
       "truncated": false
     },
@@ -538,7 +538,7 @@
       "branch": "main",
       "description": "Public GitHub account metadata with incremental collection and sparse JSON search; no scores or rankings.",
       "archived": false,
-      "sha": "86e1f794f91e3146678ca20cd47ac9a8ec605a41",
+      "sha": "11f887f88cf985edb01884e73aadb1c48b27e87e",
       "paths": [],
       "truncated": false
     },
@@ -718,7 +718,7 @@
       "branch": "main",
       "description": "Lightweight Git-backed Markdown forum with a Go writer and static GitHub Pages reader",
       "archived": false,
-      "sha": "82072d7d966d2b301ce33614bf234858aecd8ed1",
+      "sha": "b6a3c1c6a2ddc3b312d8c70885f33bc3c26739ee",
       "paths": [],
       "truncated": false
     },
@@ -810,7 +810,7 @@
       "branch": "main",
       "description": "LIghtJUNction 的开源项目目录 · Searchable GitHub project index for Rust, Linux, Android, AI and game modding.",
       "archived": false,
-      "sha": "8008a8471c71843f24b10047954090a991f0f3c7",
+      "sha": "387cb14e825299795a66d8c2ae6454a88c12ac20",
       "paths": [],
       "truncated": false
     },
@@ -1050,7 +1050,7 @@
       "branch": "main",
       "description": "Reproducible sing-box rule sets for MagicNet, with compiled SRS archives and source manifests.",
       "archived": false,
-      "sha": "bf97b6dabbf871a4e88664a696e31282f3559a45",
+      "sha": "0400951a84fc9274355976a59ab4495ca9858490",
       "paths": [],
       "truncated": false
     },
@@ -1146,7 +1146,7 @@
       "branch": "main",
       "description": "Community Linux DKMS drivers for MECHREVO (机械革命) laptops, based on TUXEDO drivers. See the model-by-model support table.",
       "archived": false,
-      "sha": "626cb5fd27deacf3047fa3ab5c40179d94bdaf27",
+      "sha": "b4e530a7c966c3b05a30780d8a9345cc00df2fbc",
       "paths": [
         "docs/skills/mechrevo-verification/SKILL.md"
       ],
@@ -1184,7 +1184,7 @@
       "branch": "main",
       "description": "Reusable motion design skills, editable templates, and a deterministic film studio.",
       "archived": false,
-      "sha": "06620b0a05878bf83d5b832cc322a08413435a2b",
+      "sha": "b925769b30073116ee606dc9a6ac675a03c04911",
       "paths": [
         "skills/abstract-field-sculpture/SKILL.md",
         "skills/adaptive-video-art/SKILL.md",
@@ -1450,18 +1450,6 @@
       "truncated": false
     },
     {
-      "repo": "LIghtJUNction/rstrbot-implementation",
-      "branch": "main",
-      "description": "Generated implementation for the RstrBot recipe project",
-      "archived": false,
-      "sha": "68f8232b1e018817fec8c19872d6b9d2c88e119f",
-      "paths": [
-        ".agents/skills/rstrbot-development/SKILL.md",
-        ".agents/skills/rstrbot-plugin-development/SKILL.md"
-      ],
-      "truncated": false
-    },
-    {
       "repo": "LIghtJUNction/SeliMirror",
       "branch": "main",
       "description": " A KernelPatch module that provides a baseline SELinux policy view for Android userspace queries.",
@@ -1513,7 +1501,7 @@
       "branch": "main",
       "description": "Self-hostable Model Context Protocol (MCP) gateway and CLI for sharing selected files, commands and local MCP services across devices, with LAN file transfers and relay fallback.",
       "archived": false,
-      "sha": "4a0a6748e57c06aa708b7b5bebbeb435e19ced87",
+      "sha": "11509b42e86a67a47e986710a4194fe45b31e21d",
       "paths": [],
       "truncated": false
     },
@@ -1592,15 +1580,6 @@
       "paths": [
         ".agents/skills/video-work-api/SKILL.md"
       ],
-      "truncated": false
-    },
-    {
-      "repo": "LIghtJUNction/weyriva-shell",
-      "branch": "main",
-      "description": "A fluid, extensible Wayland desktop shell built around niri.",
-      "archived": false,
-      "sha": "68b230c6da56a937764ca0dac06a98922b6ccbef",
-      "paths": [],
       "truncated": false
     },
     {
@@ -2185,6 +2164,15 @@
       "description": null,
       "archived": false,
       "sha": "3213f9b1bbc2bf8a2028cc1729506f0255d4c8a8",
+      "paths": [],
+      "truncated": false
+    },
+    {
+      "repo": "LIghtJUNction/zzu-roam",
+      "branch": "main",
+      "description": "漫游郑大 · 在郑州大学主楼与镜池之间步行、飞行，挑战穿越航线。A fan-made WebGL campus game.",
+      "archived": false,
+      "sha": "88bbbd5a004ca9879d60b7786e2b89cb70d1da2a",
       "paths": [],
       "truncated": false
     }
