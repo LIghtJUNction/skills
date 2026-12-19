@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "checked_at": "2026-12-18T02:27:15.788894+00:00",
+  "checked_at": "2026-12-19T02:31:51.882712+00:00",
   "repositories": [
     {
       "repo": "LIghtJUNction/ace5-kernelsu-next-susfs",
@@ -538,7 +538,7 @@
       "branch": "main",
       "description": "Public GitHub account metadata with incremental collection and sparse JSON search; no scores or rankings.",
       "archived": false,
-      "sha": "11f887f88cf985edb01884e73aadb1c48b27e87e",
+      "sha": "6f1c36b063b40af15ed23292dce5afb08c7ddff7",
       "paths": [],
       "truncated": false
     },
@@ -691,6 +691,15 @@
       "truncated": false
     },
     {
+      "repo": "LIghtJUNction/foldmind",
+      "branch": "master",
+      "description": "FoldMind: Adaptive-Depth Looped Transformer + Load-Execute-Store Neural CPU + LZ77/SharedBasis/zstd Compression",
+      "archived": false,
+      "sha": "534c767145d09a2d065b3fd8093cce295e7f00d3",
+      "paths": [],
+      "truncated": false
+    },
+    {
       "repo": "LIghtJUNction/geg",
       "branch": "main",
       "description": "Offline semantic search for local code and text. A grep-style Rust CLI with on-device EmbeddingGemma inference and optional repository indexing.",
@@ -718,7 +727,7 @@
       "branch": "main",
       "description": "Lightweight Git-backed Markdown forum with a Go writer and static GitHub Pages reader",
       "archived": false,
-      "sha": "b6a3c1c6a2ddc3b312d8c70885f33bc3c26739ee",
+      "sha": "cd10fef2784e506486aaa24f0fad950fc55b3307",
       "paths": [],
       "truncated": false
     },
@@ -810,7 +819,7 @@
       "branch": "main",
       "description": "LIghtJUNction 的开源项目目录 · Searchable GitHub project index for Rust, Linux, Android, AI and game modding.",
       "archived": false,
-      "sha": "387cb14e825299795a66d8c2ae6454a88c12ac20",
+      "sha": "91666d25d424076c177a160b5e1a4793f7f121e8",
       "paths": [],
       "truncated": false
     },
@@ -1010,7 +1019,7 @@
       "branch": "main",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "archived": false,
-      "sha": "9103d47a705110f8fde6e1297d9bb502804dbe22",
+      "sha": "182c711f7ee63fde2ee9595610f84bac97d63e66",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1501,7 +1510,7 @@
       "branch": "main",
       "description": "Self-hostable Model Context Protocol (MCP) gateway and CLI for sharing selected files, commands and local MCP services across devices, with LAN file transfers and relay fallback.",
       "archived": false,
-      "sha": "11509b42e86a67a47e986710a4194fe45b31e21d",
+      "sha": "03bce1ed9a82d80c2459ad50abc8ff0a2eb38530",
       "paths": [],
       "truncated": false
     },
@@ -1519,7 +1528,7 @@
       "branch": "main",
       "description": "Windows desktop client for SSMCP with a bundled CLI",
       "archived": false,
-      "sha": "2af1c94b9a1d17313905c3c4db9cce23a1a8bdfb",
+      "sha": "0f66d0db7027e17fd519a07b94d625aae043817f",
       "paths": [],
       "truncated": false
     },
@@ -1567,7 +1576,7 @@
       "branch": "main",
       "description": "Memory-first video editing for agents. Cut, pipe RGB frames, undo, and export from a scriptable shell.",
       "archived": false,
-      "sha": "d2d1b41094118d4d789df144b60f17a3d0862501",
+      "sha": "5140594691fdf1931d98692f108cb143b3bd7a65",
       "paths": [],
       "truncated": false
     },
@@ -1580,6 +1589,15 @@
       "paths": [
         ".agents/skills/video-work-api/SKILL.md"
       ],
+      "truncated": false
+    },
+    {
+      "repo": "LIghtJUNction/water.cpp",
+      "branch": "main",
+      "description": "C++17 spectral water renderer · silver, shoal and amber",
+      "archived": false,
+      "sha": "d626b7d4d30804b703df11626305c06643eed1c2",
+      "paths": [],
       "truncated": false
     },
     {
