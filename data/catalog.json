@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "checked_at": "2026-12-19T02:31:51.882712+00:00",
+  "checked_at": "2026-12-20T02:26:18.969527+00:00",
   "repositories": [
     {
       "repo": "LIghtJUNction/ace5-kernelsu-next-susfs",
@@ -136,7 +136,7 @@
       "branch": "main",
       "description": "Android MCP host with on-device controls, accessibility tools and opt-in APK plugins",
       "archived": false,
-      "sha": "b53bf42193fb855509b2fa915f44a705915025d5",
+      "sha": "e985c4a499201e9aed353a468dec308c07f990da",
       "paths": [],
       "truncated": false
     },
@@ -219,7 +219,7 @@
       "branch": "main",
       "description": "AndroidSubSystem4Linux runs a GNU/Linux userspace on rooted arm64 Android with Termux and Rurima.",
       "archived": false,
-      "sha": "b6f0acf9bc5b31ea9bbd22fc08aecf5b56ef3687",
+      "sha": "aa8da55fb3fda20b16afe81bbb1e4d6aa32bfae5",
       "paths": [],
       "truncated": false
     },
@@ -538,7 +538,7 @@
       "branch": "main",
       "description": "Public GitHub account metadata with incremental collection and sparse JSON search; no scores or rankings.",
       "archived": false,
-      "sha": "6f1c36b063b40af15ed23292dce5afb08c7ddff7",
+      "sha": "6f2afc5b08629a3405ab3cf501763e87f2b8a193",
       "paths": [],
       "truncated": false
     },
@@ -727,7 +727,7 @@
       "branch": "main",
       "description": "Lightweight Git-backed Markdown forum with a Go writer and static GitHub Pages reader",
       "archived": false,
-      "sha": "cd10fef2784e506486aaa24f0fad950fc55b3307",
+      "sha": "fae11ca814bfc1264d8e3007432998ecb4d7b76b",
       "paths": [],
       "truncated": false
     },
@@ -819,7 +819,7 @@
       "branch": "main",
       "description": "LIghtJUNction 的开源项目目录 · Searchable GitHub project index for Rust, Linux, Android, AI and game modding.",
       "archived": false,
-      "sha": "91666d25d424076c177a160b5e1a4793f7f121e8",
+      "sha": "9662f7d18e5cec5262d630e1b19f6e680e5d81f2",
       "paths": [],
       "truncated": false
     },
@@ -1510,7 +1510,7 @@
       "branch": "main",
       "description": "Self-hostable Model Context Protocol (MCP) gateway and CLI for sharing selected files, commands and local MCP services across devices, with LAN file transfers and relay fallback.",
       "archived": false,
-      "sha": "03bce1ed9a82d80c2459ad50abc8ff0a2eb38530",
+      "sha": "f8ca796a349b234e1d9d86b153b7b04b8573bbf3",
       "paths": [],
       "truncated": false
     },
@@ -1528,7 +1528,7 @@
       "branch": "main",
       "description": "Windows desktop client for SSMCP with a bundled CLI",
       "archived": false,
-      "sha": "0f66d0db7027e17fd519a07b94d625aae043817f",
+      "sha": "0ec7e3515b3a3bcbbd31a906a0e73e4f1fac5522",
       "paths": [],
       "truncated": false
     },
