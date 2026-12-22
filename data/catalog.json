@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "checked_at": "2026-12-21T02:29:00.599280+00:00",
+  "checked_at": "2026-12-22T02:28:27.019959+00:00",
   "repositories": [
     {
       "repo": "LIghtJUNction/ace5-kernelsu-next-susfs",
@@ -129,15 +129,6 @@
       "paths": [
         "SKILL.md"
       ],
-      "truncated": false
-    },
-    {
-      "repo": "LIghtJUNction/android-mcp",
-      "branch": "main",
-      "description": "Android MCP host with on-device controls, accessibility tools and opt-in APK plugins",
-      "archived": false,
-      "sha": "a99f6f44efc7ee4f5e37c00fa6ba16ffdfbcb685",
-      "paths": [],
       "truncated": false
     },
     {
@@ -275,7 +266,7 @@
       "branch": "main",
       "description": "Rust 哔哩哔哩直播控制台，提供原生桌面、CLI、MCP 和 zuse 脚本入口。",
       "archived": false,
-      "sha": "b60d99ddc28c05eb43d9492ac6766067ad11bca7",
+      "sha": "58466f1f498b66714d4b5a8394de1ee03bd3d604",
       "paths": [],
       "truncated": false
     },
@@ -538,7 +529,7 @@
       "branch": "main",
       "description": "Public GitHub account metadata with incremental collection and sparse JSON search; no scores or rankings.",
       "archived": false,
-      "sha": "bb9b41b92ea8e9f8d7838635bf0df524bd71561c",
+      "sha": "91792d69278c2c88d8533bd085162e2611812457",
       "paths": [],
       "truncated": false
     },
@@ -547,7 +538,7 @@
       "branch": "main",
       "description": "Rust 抖音命令行工具（douyin-cli）：搜索作品、导出评论、下载媒体、离线分析，并提供 OpenAPI 客户端和 MCP 服务。",
       "archived": false,
-      "sha": "c5722f9ce4effd263219d2c1dd7a86abb0006c15",
+      "sha": "d4e4a86a0899abf115e99cfbc75e22adcf8ceb2d",
       "paths": [
         ".agents/skills/douyin/SKILL.md"
       ],
@@ -819,7 +810,7 @@
       "branch": "main",
       "description": "LIghtJUNction 的开源项目目录 · Searchable GitHub project index for Rust, Linux, Android, AI and game modding.",
       "archived": false,
-      "sha": "4a9080abafcfcc4eda61fc61e1a371a51df6b7f5",
+      "sha": "1c30f696408cf747ad456e9caff9ac7f5b64e5b5",
       "paths": [],
       "truncated": false
     },
@@ -828,7 +819,7 @@
       "branch": "main",
       "description": "Laboratory Safety Management Information System",
       "archived": false,
-      "sha": "92051484fc9c406ecf83efa4dcda3275e9412d78",
+      "sha": "1cfe5da02d14479a62a1b1d2be60b0a8d837d655",
       "paths": [],
       "truncated": false
     },
@@ -1028,7 +1019,7 @@
       "branch": "main",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "archived": false,
-      "sha": "9f083c8abcab71b6b72db6854100993cd023f225",
+      "sha": "f0804e5523f6a6440c5f9d17ec89211fc554f1e1",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1044,7 +1035,7 @@
       "branch": "main",
       "description": "MagicNet Android implementation source, pinned by the MagicNet recipe repository.",
       "archived": false,
-      "sha": "e11b421f4398f7e15d8fb49310b6e130568222fa",
+      "sha": "c7ca3d9aa897b511732f92ac237bc0bbad3be845",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1193,7 +1184,7 @@
       "branch": "main",
       "description": "VLESS + Reality + Hysteria2 + XTLS-Vision/xhttp",
       "archived": false,
-      "sha": "0eb41fed355256f6e1625c1241d71eed0ef33323",
+      "sha": "08881e55fefa16ca0558eed761876ce74949e031",
       "paths": [],
       "truncated": false
     },
@@ -1202,7 +1193,7 @@
       "branch": "main",
       "description": "Reusable motion design skills, editable templates, and a deterministic film studio.",
       "archived": false,
-      "sha": "b925769b30073116ee606dc9a6ac675a03c04911",
+      "sha": "99c7b9f8897e78bc78f1464199f95551dbbe5bd9",
       "paths": [
         "skills/abstract-field-sculpture/SKILL.md",
         "skills/adaptive-video-art/SKILL.md",
@@ -1286,7 +1277,7 @@
       "branch": "main",
       "description": "Headless test harness for Oxygen Not Included mods: real native simulation, isolated C# tests, no game launch",
       "archived": false,
-      "sha": "4699c259f25c9eb6cc42d7d7177daed2a6ef36b5",
+      "sha": "659fd9b45a9c5775a4b24b4595e9a00776679f5f",
       "paths": [
         ".agents/skills/oni-harness/SKILL.md"
       ],
@@ -1501,7 +1492,7 @@
       "branch": "main",
       "description": "System One decisions for shell pipelines — Rust CLI, local relay and typed Python SDK",
       "archived": false,
-      "sha": "14f0dbd50893de76fd27e0320189f625a704d884",
+      "sha": "ad633429189c4536e9a0628a60daba710939fade",
       "paths": [],
       "truncated": false
     },
@@ -1519,7 +1510,7 @@
       "branch": "main",
       "description": "Self-hostable Model Context Protocol (MCP) gateway and CLI for sharing selected files, commands and local MCP services across devices, with LAN file transfers and relay fallback.",
       "archived": false,
-      "sha": "95266a440b76f5ddbcb85c5432cba439d264f352",
+      "sha": "140171f62d8ae8abd4b65d153fdd0934a2609a01",
       "paths": [],
       "truncated": false
     },
@@ -1781,7 +1772,7 @@
       "branch": "main",
       "description": null,
       "archived": false,
-      "sha": "39520894496dc6a0fef07f925e8d6dc3682a264b",
+      "sha": "354a5e0359e3f8c51adab53a69f61845d9103cc8",
       "paths": [],
       "truncated": false
     },
@@ -1844,7 +1835,7 @@
       "branch": "main",
       "description": "Optional Magpie-compatible privacy and community plugin adapters for zcalld",
       "archived": false,
-      "sha": "8a9ca5d79ddde5b8d7c7a935e5a3c1b388ff702f",
+      "sha": "3d48ae582c51558a2b3912e8b6cecf19673dca06",
       "paths": [],
       "truncated": false
     },
