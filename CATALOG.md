@@ -2,7 +2,7 @@
 
 [返回首页](README.md)
 
-截至 2026-12-23（UTC），检查了 **187** 个公开非 Fork 仓库，其中 **54** 个仓库有技能，共 **493** 个 `SKILL.md` 文件入口。这是文件入口数量，未按名称或内容去重。汇总仓库本身不计入扫描。
+截至 2026-12-24（UTC），检查了 **188** 个公开非 Fork 仓库，其中 **54** 个仓库有技能，共 **493** 个 `SKILL.md` 文件入口。这是文件入口数量，未按名称或内容去重。汇总仓库本身不计入扫描。
 
 按来源仓库排列；同名入口保留各自路径。技能名称取自目录名，根目录技能用仓库名表示，未解析 frontmatter。
 快照链接固定到本次核对的提交。项目随附技能可能来自第三方，归属与许可请看原仓库。
@@ -31,7 +31,7 @@
 
 | 技能入口 | 仓库内路径 | 核对快照 |
 | --- | --- | --- |
-| [amaildir](https://github.com/LIghtJUNction/amaildir/blob/main/.agents/skills/amaildir/SKILL.md) | `.agents/skills/amaildir/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/amaildir/blob/4fc84371f7aedf850d62249f1cad76c809d24fc5/.agents/skills/amaildir/SKILL.md) |
+| [amaildir](https://github.com/LIghtJUNction/amaildir/blob/main/.agents/skills/amaildir/SKILL.md) | `.agents/skills/amaildir/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/amaildir/blob/f8926e95cdf4f0599fd54128b0150452b288bda2/.agents/skills/amaildir/SKILL.md) |
 
 ### [LIghtJUNction/android-app-development](https://github.com/LIghtJUNction/android-app-development)
 
@@ -57,7 +57,7 @@
 
 | 技能入口 | 仓库内路径 | 核对快照 |
 | --- | --- | --- |
-| [ascii-morph-gif](https://github.com/LIghtJUNction/ascii-morph-gif/blob/main/skills/ascii-morph-gif/SKILL.md) | `skills/ascii-morph-gif/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/ascii-morph-gif/blob/6da15555364aa25dd37947434743da5a5c7599dd/skills/ascii-morph-gif/SKILL.md) |
+| [ascii-morph-gif](https://github.com/LIghtJUNction/ascii-morph-gif/blob/main/skills/ascii-morph-gif/SKILL.md) | `skills/ascii-morph-gif/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/ascii-morph-gif/blob/77b551c062d275fced107f19d0bd780de7705027/skills/ascii-morph-gif/SKILL.md) |
 
 ### [LIghtJUNction/awesome-submit](https://github.com/LIghtJUNction/awesome-submit)
 
@@ -82,7 +82,7 @@
 
 | 技能入口 | 仓库内路径 | 核对快照 |
 | --- | --- | --- |
-| [codensity](https://github.com/LIghtJUNction/codensity/blob/main/.agents/skills/codensity/SKILL.md) | `.agents/skills/codensity/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/codensity/blob/8476c5a67e9e2e1823ce2b948398245732d71f9e/.agents/skills/codensity/SKILL.md) |
+| [codensity](https://github.com/LIghtJUNction/codensity/blob/main/.agents/skills/codensity/SKILL.md) | `.agents/skills/codensity/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/codensity/blob/af8c7b344438d016e22549b68cd41df5ef40605f/.agents/skills/codensity/SKILL.md) |
 
 ### [LIghtJUNction/codex-sync](https://github.com/LIghtJUNction/codex-sync)
 
@@ -94,9 +94,9 @@
 
 | 技能入口 | 仓库内路径 | 核对快照 |
 | --- | --- | --- |
-| [coolapk-post](https://github.com/LIghtJUNction/coolapk-cli/blob/main/.agents/skills/coolapk-post/SKILL.md) | `.agents/skills/coolapk-post/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/coolapk-cli/blob/e3541844692ec98a8cc1c8de403d1b91bf1d3d9c/.agents/skills/coolapk-post/SKILL.md) |
-| [coolapk-search](https://github.com/LIghtJUNction/coolapk-cli/blob/main/.agents/skills/coolapk-search/SKILL.md) | `.agents/skills/coolapk-search/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/coolapk-cli/blob/e3541844692ec98a8cc1c8de403d1b91bf1d3d9c/.agents/skills/coolapk-search/SKILL.md) |
-| [coolapk-style](https://github.com/LIghtJUNction/coolapk-cli/blob/main/.agents/skills/coolapk-style/SKILL.md) | `.agents/skills/coolapk-style/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/coolapk-cli/blob/e3541844692ec98a8cc1c8de403d1b91bf1d3d9c/.agents/skills/coolapk-style/SKILL.md) |
+| [coolapk-post](https://github.com/LIghtJUNction/coolapk-cli/blob/main/.agents/skills/coolapk-post/SKILL.md) | `.agents/skills/coolapk-post/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/coolapk-cli/blob/b0a4f4372567ce2d6367bed51d09a3156bf7acb5/.agents/skills/coolapk-post/SKILL.md) |
+| [coolapk-search](https://github.com/LIghtJUNction/coolapk-cli/blob/main/.agents/skills/coolapk-search/SKILL.md) | `.agents/skills/coolapk-search/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/coolapk-cli/blob/b0a4f4372567ce2d6367bed51d09a3156bf7acb5/.agents/skills/coolapk-search/SKILL.md) |
+| [coolapk-style](https://github.com/LIghtJUNction/coolapk-cli/blob/main/.agents/skills/coolapk-style/SKILL.md) | `.agents/skills/coolapk-style/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/coolapk-cli/blob/b0a4f4372567ce2d6367bed51d09a3156bf7acb5/.agents/skills/coolapk-style/SKILL.md) |
 
 ### [LIghtJUNction/coolapk-skills](https://github.com/LIghtJUNction/coolapk-skills)
 
@@ -252,7 +252,7 @@
 
 | 技能入口 | 仓库内路径 | 核对快照 |
 | --- | --- | --- |
-| [douyin](https://github.com/LIghtJUNction/douyin/blob/main/.agents/skills/douyin/SKILL.md) | `.agents/skills/douyin/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/douyin/blob/3ba9c96d8e92a4ad05dfdc88c49f319231f32c1d/.agents/skills/douyin/SKILL.md) |
+| [douyin](https://github.com/LIghtJUNction/douyin/blob/main/.agents/skills/douyin/SKILL.md) | `.agents/skills/douyin/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/douyin/blob/11d714c2d2360cfe981456a8d83926711930e437/.agents/skills/douyin/SKILL.md) |
 
 ### [LIghtJUNction/draw-project-meme](https://github.com/LIghtJUNction/draw-project-meme)
 
@@ -391,30 +391,30 @@
 
 | 技能入口 | 仓库内路径 | 核对快照 |
 | --- | --- | --- |
-| [android-cli](https://github.com/LIghtJUNction/MagicNet/blob/main/.agents/skills/android-cli/SKILL.md) | `.agents/skills/android-cli/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/.agents/skills/android-cli/SKILL.md) |
-| [kamfw](https://github.com/LIghtJUNction/MagicNet/blob/main/.agents/skills/kamfw/SKILL.md) | `.agents/skills/kamfw/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/.agents/skills/kamfw/SKILL.md) |
-| [magicnet-device-debugging](https://github.com/LIghtJUNction/MagicNet/blob/main/.agents/skills/magicnet-device-debugging/SKILL.md) | `.agents/skills/magicnet-device-debugging/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/.agents/skills/magicnet-device-debugging/SKILL.md) |
-| [perfetto-sql](https://github.com/LIghtJUNction/MagicNet/blob/main/.agents/skills/perfetto-sql/SKILL.md) | `.agents/skills/perfetto-sql/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/.agents/skills/perfetto-sql/SKILL.md) |
-| [perfetto-trace-analysis](https://github.com/LIghtJUNction/MagicNet/blob/main/.agents/skills/perfetto-trace-analysis/SKILL.md) | `.agents/skills/perfetto-trace-analysis/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/.agents/skills/perfetto-trace-analysis/SKILL.md) |
-| [recipe-maintenance](https://github.com/LIghtJUNction/MagicNet/blob/main/.agents/skills/recipe-maintenance/SKILL.md) | `.agents/skills/recipe-maintenance/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/.agents/skills/recipe-maintenance/SKILL.md) |
+| [android-cli](https://github.com/LIghtJUNction/MagicNet/blob/main/.agents/skills/android-cli/SKILL.md) | `.agents/skills/android-cli/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/MagicNet/blob/d61ba85a09ac9ac086a9b386bf57b1adff51ba60/.agents/skills/android-cli/SKILL.md) |
+| [kamfw](https://github.com/LIghtJUNction/MagicNet/blob/main/.agents/skills/kamfw/SKILL.md) | `.agents/skills/kamfw/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/MagicNet/blob/d61ba85a09ac9ac086a9b386bf57b1adff51ba60/.agents/skills/kamfw/SKILL.md) |
+| [magicnet-device-debugging](https://github.com/LIghtJUNction/MagicNet/blob/main/.agents/skills/magicnet-device-debugging/SKILL.md) | `.agents/skills/magicnet-device-debugging/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/MagicNet/blob/d61ba85a09ac9ac086a9b386bf57b1adff51ba60/.agents/skills/magicnet-device-debugging/SKILL.md) |
+| [perfetto-sql](https://github.com/LIghtJUNction/MagicNet/blob/main/.agents/skills/perfetto-sql/SKILL.md) | `.agents/skills/perfetto-sql/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/MagicNet/blob/d61ba85a09ac9ac086a9b386bf57b1adff51ba60/.agents/skills/perfetto-sql/SKILL.md) |
+| [perfetto-trace-analysis](https://github.com/LIghtJUNction/MagicNet/blob/main/.agents/skills/perfetto-trace-analysis/SKILL.md) | `.agents/skills/perfetto-trace-analysis/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/MagicNet/blob/d61ba85a09ac9ac086a9b386bf57b1adff51ba60/.agents/skills/perfetto-trace-analysis/SKILL.md) |
+| [recipe-maintenance](https://github.com/LIghtJUNction/MagicNet/blob/main/.agents/skills/recipe-maintenance/SKILL.md) | `.agents/skills/recipe-maintenance/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/MagicNet/blob/d61ba85a09ac9ac086a9b386bf57b1adff51ba60/.agents/skills/recipe-maintenance/SKILL.md) |
 
 ### [LIghtJUNction/magicnet-android](https://github.com/LIghtJUNction/magicnet-android)
 
 | 技能入口 | 仓库内路径 | 核对快照 |
 | --- | --- | --- |
-| [android-cli](https://github.com/LIghtJUNction/magicnet-android/blob/main/.agents/skills/android-cli/SKILL.md) | `.agents/skills/android-cli/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/magicnet-android/blob/3535d75f756b82956d906d15f0d87930802e51ae/.agents/skills/android-cli/SKILL.md) |
-| [kamfw](https://github.com/LIghtJUNction/magicnet-android/blob/main/.agents/skills/kamfw/SKILL.md) | `.agents/skills/kamfw/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/magicnet-android/blob/3535d75f756b82956d906d15f0d87930802e51ae/.agents/skills/kamfw/SKILL.md) |
-| [magicnet-device-debugging](https://github.com/LIghtJUNction/magicnet-android/blob/main/.agents/skills/magicnet-device-debugging/SKILL.md) | `.agents/skills/magicnet-device-debugging/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/magicnet-android/blob/3535d75f756b82956d906d15f0d87930802e51ae/.agents/skills/magicnet-device-debugging/SKILL.md) |
-| [perfetto-sql](https://github.com/LIghtJUNction/magicnet-android/blob/main/.agents/skills/perfetto-sql/SKILL.md) | `.agents/skills/perfetto-sql/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/magicnet-android/blob/3535d75f756b82956d906d15f0d87930802e51ae/.agents/skills/perfetto-sql/SKILL.md) |
-| [perfetto-trace-analysis](https://github.com/LIghtJUNction/magicnet-android/blob/main/.agents/skills/perfetto-trace-analysis/SKILL.md) | `.agents/skills/perfetto-trace-analysis/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/magicnet-android/blob/3535d75f756b82956d906d15f0d87930802e51ae/.agents/skills/perfetto-trace-analysis/SKILL.md) |
+| [android-cli](https://github.com/LIghtJUNction/magicnet-android/blob/main/.agents/skills/android-cli/SKILL.md) | `.agents/skills/android-cli/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/magicnet-android/blob/34243a1ff487983aefcf6658903ba629aea37cb1/.agents/skills/android-cli/SKILL.md) |
+| [kamfw](https://github.com/LIghtJUNction/magicnet-android/blob/main/.agents/skills/kamfw/SKILL.md) | `.agents/skills/kamfw/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/magicnet-android/blob/34243a1ff487983aefcf6658903ba629aea37cb1/.agents/skills/kamfw/SKILL.md) |
+| [magicnet-device-debugging](https://github.com/LIghtJUNction/magicnet-android/blob/main/.agents/skills/magicnet-device-debugging/SKILL.md) | `.agents/skills/magicnet-device-debugging/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/magicnet-android/blob/34243a1ff487983aefcf6658903ba629aea37cb1/.agents/skills/magicnet-device-debugging/SKILL.md) |
+| [perfetto-sql](https://github.com/LIghtJUNction/magicnet-android/blob/main/.agents/skills/perfetto-sql/SKILL.md) | `.agents/skills/perfetto-sql/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/magicnet-android/blob/34243a1ff487983aefcf6658903ba629aea37cb1/.agents/skills/perfetto-sql/SKILL.md) |
+| [perfetto-trace-analysis](https://github.com/LIghtJUNction/magicnet-android/blob/main/.agents/skills/perfetto-trace-analysis/SKILL.md) | `.agents/skills/perfetto-trace-analysis/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/magicnet-android/blob/34243a1ff487983aefcf6658903ba629aea37cb1/.agents/skills/perfetto-trace-analysis/SKILL.md) |
 
 ### [LIghtJUNction/magpie-context-folding](https://github.com/LIghtJUNction/magpie-context-folding)
 
 | 技能入口 | 仓库内路径 | 核对快照 |
 | --- | --- | --- |
-| [context-folding](https://github.com/LIghtJUNction/magpie-context-folding/blob/main/.agents/skills/context-folding/SKILL.md) | `.agents/skills/context-folding/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/magpie-context-folding/blob/f25482f4e472b6cc7aaa04b9adfc605a9bf9adea/.agents/skills/context-folding/SKILL.md) |
-| [context-folding](https://github.com/LIghtJUNction/magpie-context-folding/blob/main/context-folding/skills/context-folding/SKILL.md) | `context-folding/skills/context-folding/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/magpie-context-folding/blob/f25482f4e472b6cc7aaa04b9adfc605a9bf9adea/context-folding/skills/context-folding/SKILL.md) |
-| [source-fold-markers](https://github.com/LIghtJUNction/magpie-context-folding/blob/main/context-folding/skills/source-fold-markers/SKILL.md) | `context-folding/skills/source-fold-markers/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/magpie-context-folding/blob/f25482f4e472b6cc7aaa04b9adfc605a9bf9adea/context-folding/skills/source-fold-markers/SKILL.md) |
+| [context-folding](https://github.com/LIghtJUNction/magpie-context-folding/blob/main/.agents/skills/context-folding/SKILL.md) | `.agents/skills/context-folding/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/magpie-context-folding/blob/141deb726e1d36d7e16314fc00d503fc5bf403b5/.agents/skills/context-folding/SKILL.md) |
+| [context-folding](https://github.com/LIghtJUNction/magpie-context-folding/blob/main/context-folding/skills/context-folding/SKILL.md) | `context-folding/skills/context-folding/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/magpie-context-folding/blob/141deb726e1d36d7e16314fc00d503fc5bf403b5/context-folding/skills/context-folding/SKILL.md) |
+| [source-fold-markers](https://github.com/LIghtJUNction/magpie-context-folding/blob/main/context-folding/skills/source-fold-markers/SKILL.md) | `context-folding/skills/source-fold-markers/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/magpie-context-folding/blob/141deb726e1d36d7e16314fc00d503fc5bf403b5/context-folding/skills/source-fold-markers/SKILL.md) |
 
 ### [LIghtJUNction/markref](https://github.com/LIghtJUNction/markref)
 
@@ -495,7 +495,7 @@
 
 | 技能入口 | 仓库内路径 | 核对快照 |
 | --- | --- | --- |
-| [oni-harness](https://github.com/LIghtJUNction/OniHarness/blob/main/.agents/skills/oni-harness/SKILL.md) | `.agents/skills/oni-harness/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/OniHarness/blob/659fd9b45a9c5775a4b24b4595e9a00776679f5f/.agents/skills/oni-harness/SKILL.md) |
+| [oni-harness](https://github.com/LIghtJUNction/OniHarness/blob/main/.agents/skills/oni-harness/SKILL.md) | `.agents/skills/oni-harness/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/OniHarness/blob/a9ba585dfd7eb82870b4a70bd8de1b55d3cfc49d/.agents/skills/oni-harness/SKILL.md) |
 
 ### [LIghtJUNction/OniMods](https://github.com/LIghtJUNction/OniMods)
 
@@ -552,7 +552,7 @@
 
 | 技能入口 | 仓库内路径 | 核对快照 |
 | --- | --- | --- |
-| [ssmcp](https://github.com/LIghtJUNction/ssmcp/blob/main/skills/ssmcp/SKILL.md) | `skills/ssmcp/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/ssmcp/blob/8e362ff8c6b40c7cdba0d6a486b207eae1f6f01b/skills/ssmcp/SKILL.md) |
+| [ssmcp](https://github.com/LIghtJUNction/ssmcp/blob/main/skills/ssmcp/SKILL.md) | `skills/ssmcp/SKILL.md` | [固定版本](https://github.com/LIghtJUNction/ssmcp/blob/6b43dcae76186eb384016c6783a2a6538523d1c5/skills/ssmcp/SKILL.md) |
 
 ### [LIghtJUNction/used-car-video-copywriting-skill](https://github.com/LIghtJUNction/used-car-video-copywriting-skill)
 

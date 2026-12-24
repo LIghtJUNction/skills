@@ -1,7 +1,16 @@
 {
   "owner": "LIghtJUNction",
-  "checked_at": "2026-12-23T02:28:20.696077+00:00",
+  "checked_at": "2026-12-24T02:27:48.188923+00:00",
   "repositories": [
+    {
+      "repo": "LIghtJUNction/.github",
+      "branch": "main",
+      "description": "Shared contribution guidance and community templates",
+      "archived": false,
+      "sha": "d93c97f604dfdebde6d311b3f4bdf76bc91fe712",
+      "paths": [],
+      "truncated": false
+    },
     {
       "repo": "LIghtJUNction/ace5-kernelsu-next-susfs",
       "branch": "ace5-kernelsu-next-susfs",
@@ -85,7 +94,7 @@
       "branch": "main",
       "description": "Native exhaustive assembly synthesis, algorithm optimization, and automated theorem search with Lean verification",
       "archived": false,
-      "sha": "c79620045a36e0478f0d8f311d09ab8df828a231",
+      "sha": "98c4b16b53a39d82b7f502142f5b0b510b8e1ca9",
       "paths": [],
       "truncated": false
     },
@@ -114,7 +123,7 @@
       "branch": "main",
       "description": "Asynchronous agent collaboration over a shared drive.",
       "archived": false,
-      "sha": "4fc84371f7aedf850d62249f1cad76c809d24fc5",
+      "sha": "f8926e95cdf4f0599fd54128b0150452b288bda2",
       "paths": [
         ".agents/skills/amaildir/SKILL.md"
       ],
@@ -208,7 +217,7 @@
       "branch": "main",
       "description": "A Codex skill for clean looping ASCII morph GIFs. No watermarks, captions or footers.",
       "archived": false,
-      "sha": "6da15555364aa25dd37947434743da5a5c7599dd",
+      "sha": "77b551c062d275fced107f19d0bd780de7705027",
       "paths": [
         "skills/ascii-morph-gif/SKILL.md"
       ],
@@ -219,7 +228,7 @@
       "branch": "main",
       "description": "AndroidSubSystem4Linux runs a GNU/Linux userspace on rooted arm64 Android with Termux and Rurima.",
       "archived": false,
-      "sha": "b366150e69ec28102c7de6cf8382dd7cab3df7bb",
+      "sha": "7381e92b0a1864120b742bb7dbfd40a45efda26d",
       "paths": [],
       "truncated": false
     },
@@ -275,7 +284,7 @@
       "branch": "main",
       "description": "Rust 哔哩哔哩直播控制台，提供原生桌面、CLI、MCP 和 zuse 脚本入口。",
       "archived": false,
-      "sha": "f4a8b436288ac6092d3febc9104f6fc5fd68697f",
+      "sha": "d200e281783936c8e071db5163f7ecbbdfe7328e",
       "paths": [],
       "truncated": false
     },
@@ -325,7 +334,7 @@
       "branch": "main",
       "description": "Deterministic source-code compression density analysis",
       "archived": false,
-      "sha": "8476c5a67e9e2e1823ce2b948398245732d71f9e",
+      "sha": "af8c7b344438d016e22549b68cd41df5ef40605f",
       "paths": [
         ".agents/skills/codensity/SKILL.md"
       ],
@@ -347,7 +356,7 @@
       "branch": "main",
       "description": "A Conversation in Threads · 暗号 | An offline Three.js generative artwork",
       "archived": false,
-      "sha": "df52d7a039836c0add3f94c1ca64a13fbf8437d1",
+      "sha": "3d3a4014a6cf8501aac2adb5fb78b2e1c8d1493b",
       "paths": [],
       "truncated": false
     },
@@ -356,7 +365,7 @@
       "branch": "main",
       "description": "Rust command-line client for Coolapk (酷安). Search and browse content, sign in and publish posts with structured JSON output.",
       "archived": false,
-      "sha": "e3541844692ec98a8cc1c8de403d1b91bf1d3d9c",
+      "sha": "b0a4f4372567ce2d6367bed51d09a3156bf7acb5",
       "paths": [
         ".agents/skills/coolapk-post/SKILL.md",
         ".agents/skills/coolapk-search/SKILL.md",
@@ -547,7 +556,7 @@
       "branch": "main",
       "description": "Public GitHub account metadata with incremental collection and sparse JSON search; no scores or rankings.",
       "archived": false,
-      "sha": "5f1d03932195c3e4ef844bd6014ef046c46c249e",
+      "sha": "5b66637c8c5a0d556cc8c1f09303bbe52c7bf7fb",
       "paths": [],
       "truncated": false
     },
@@ -556,7 +565,7 @@
       "branch": "main",
       "description": "Rust 抖音命令行工具（douyin-cli）：搜索作品、导出评论、下载媒体、离线分析，并提供 OpenAPI 客户端和 MCP 服务。",
       "archived": false,
-      "sha": "3ba9c96d8e92a4ad05dfdc88c49f319231f32c1d",
+      "sha": "11d714c2d2360cfe981456a8d83926711930e437",
       "paths": [
         ".agents/skills/douyin/SKILL.md"
       ],
@@ -632,7 +641,7 @@
       "branch": "main",
       "description": "Stale-safe hash-anchored line editing for DSH",
       "archived": false,
-      "sha": "2a6d6a88b81ab2a488064ae5cb1348b12e4a08ca",
+      "sha": "10832fc0739b92f7550150852d9988b5b8237084",
       "paths": [],
       "truncated": false
     },
@@ -736,7 +745,7 @@
       "branch": "main",
       "description": "Lightweight Git-backed Markdown forum with a Go writer and static GitHub Pages reader",
       "archived": false,
-      "sha": "d05780c419cd480c305b0a5d2e7bae4654e31725",
+      "sha": "949714bb7eb64e35dc839f367afbeded1e82e4bf",
       "paths": [],
       "truncated": false
     },
@@ -828,7 +837,7 @@
       "branch": "main",
       "description": "LIghtJUNction 的开源项目目录 · Searchable GitHub project index for Rust, Linux, Android, AI and game modding.",
       "archived": false,
-      "sha": "620aaa5034fe4c7455358f33b55a201d0c3d201d",
+      "sha": "8059c3ac4d99cc1df2b70a60ec4054e64770b240",
       "paths": [],
       "truncated": false
     },
@@ -1001,7 +1010,7 @@
       "branch": "main",
       "description": "Native GTK4 Linux reference manager: local SQLite, RIS/ENW/BibTeX, no login or cloud",
       "archived": false,
-      "sha": "0c126361d5e2cd881a3fce95f8f2eb3e0f106150",
+      "sha": "7d76405b18cb8375773c2cdbfde8e6ca8f546e1f",
       "paths": [],
       "truncated": false
     },
@@ -1037,7 +1046,7 @@
       "branch": "main",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "archived": false,
-      "sha": "83f23c8a8d1b82c8b3f787ce386a1b09368bf19a",
+      "sha": "d61ba85a09ac9ac086a9b386bf57b1adff51ba60",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1053,7 +1062,7 @@
       "branch": "main",
       "description": "MagicNet Android implementation source, pinned by the MagicNet recipe repository.",
       "archived": false,
-      "sha": "3535d75f756b82956d906d15f0d87930802e51ae",
+      "sha": "34243a1ff487983aefcf6658903ba629aea37cb1",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1104,7 +1113,7 @@
       "branch": "main",
       "description": "Reversible, agent-directed context folding for Magpie with cache-aware cost guards",
       "archived": false,
-      "sha": "f25482f4e472b6cc7aaa04b9adfc605a9bf9adea",
+      "sha": "141deb726e1d36d7e16314fc00d503fc5bf403b5",
       "paths": [
         ".agents/skills/context-folding/SKILL.md",
         "context-folding/skills/context-folding/SKILL.md",
@@ -1295,7 +1304,7 @@
       "branch": "main",
       "description": "Headless test harness for Oxygen Not Included mods: real native simulation, isolated C# tests, no game launch",
       "archived": false,
-      "sha": "659fd9b45a9c5775a4b24b4595e9a00776679f5f",
+      "sha": "a9ba585dfd7eb82870b4a70bd8de1b55d3cfc49d",
       "paths": [
         ".agents/skills/oni-harness/SKILL.md"
       ],
@@ -1335,7 +1344,7 @@
       "branch": "main",
       "description": "Bridge AI harness API requests to an MCP client",
       "archived": false,
-      "sha": "298a967e89073fab65eaa47eaba7077ffc085ecb",
+      "sha": "2994bfc2250faab8e43ae193c234b1d6da906b3e",
       "paths": [],
       "truncated": false
     },
@@ -1395,7 +1404,7 @@
       "branch": "main",
       "description": "Let Pi agents reload their runtime through a single tool",
       "archived": false,
-      "sha": "01efd65a752c8cd4cdbbbc72648a46151b1921e1",
+      "sha": "f6664f1f68ebd5da778b84583222872ee389e601",
       "paths": [],
       "truncated": false
     },
@@ -1404,7 +1413,7 @@
       "branch": "main",
       "description": "把 7,840 个权重写进视频的可见像素。逐帧还原、手写测试、从零训练 MNIST · 3-bit prototype classifier in video pixels.",
       "archived": false,
-      "sha": "998ab8b9c6a542cdb96108fa9a4566441be5a147",
+      "sha": "5648eac13e8b8eea8785cb7a1eb8cc35f23dc80f",
       "paths": [],
       "truncated": false
     },
@@ -1413,7 +1422,7 @@
       "branch": "main",
       "description": "Best-Effort Extent-Same, a btrfs dedupe agent",
       "archived": false,
-      "sha": "c851916fe985d22bd6024033f38e1563194ccbd8",
+      "sha": "cd7f6f3edf6455a42b17b4c7c49aff72a62bc28b",
       "paths": [],
       "truncated": false
     },
@@ -1458,7 +1467,7 @@
       "branch": "main",
       "description": "回望 · 200 万个体的群体智能艺术实验。Rust / wgpu / WGSL · Interactive WebGPU colony",
       "archived": false,
-      "sha": "8a366fe15fc35df4f10769f9bba0062f4c6626a6",
+      "sha": "71eca3d2f8231b53b53486cfb84f3bdbdc2a231b",
       "paths": [],
       "truncated": false
     },
@@ -1528,7 +1537,7 @@
       "branch": "main",
       "description": "Self-hostable Model Context Protocol (MCP) gateway and CLI for sharing selected files, commands and local MCP services across devices, with LAN file transfers and relay fallback.",
       "archived": false,
-      "sha": "8e362ff8c6b40c7cdba0d6a486b207eae1f6f01b",
+      "sha": "6b43dcae76186eb384016c6783a2a6538523d1c5",
       "paths": [
         "skills/ssmcp/SKILL.md"
       ],
@@ -1539,7 +1548,7 @@
       "branch": "main",
       "description": "Independent pinned Unix runtime companion for SSMCP on ARM64 Android",
       "archived": false,
-      "sha": "499e5df18f3ff7fbff528c4fcf05c77a161d1e94",
+      "sha": "ba17a5f1f0afe71e039bd77a0b2c3834e97168ac",
       "paths": [],
       "truncated": false
     },
@@ -1566,7 +1575,7 @@
       "branch": "main",
       "description": "Windows desktop client for SSMCP with a bundled CLI",
       "archived": false,
-      "sha": "4ad1ad209724b8359e977821c47d78a2f8470814",
+      "sha": "398f85704681c43db58e6f8d9f870b77a58c000b",
       "paths": [],
       "truncated": false
     },
@@ -1575,7 +1584,7 @@
       "branch": "main",
       "description": "Self-host a private SSMCP receiver on Cloudflare Workers",
       "archived": false,
-      "sha": "98d99838eaf91d0a7fbcbe53894546f2af5ca9b0",
+      "sha": "e5ae3585b9958266098ae5c81eb42ce54cd735c3",
       "paths": [],
       "truncated": false
     },
@@ -1605,7 +1614,7 @@
       "branch": "main",
       "description": "A cinematic Minecraft Java shader pack for Iris with an OptiFine-compatible layout.",
       "archived": false,
-      "sha": "caf4c4f2c771895ee772d7096800dee89c22511e",
+      "sha": "75061d37d6c07a1e0f37bae811e6e400eee9ae9a",
       "paths": [],
       "truncated": false
     },
@@ -1614,7 +1623,7 @@
       "branch": "main",
       "description": "Memory-first video editing for agents. Cut, pipe RGB frames, undo, and export from a scriptable shell.",
       "archived": false,
-      "sha": "0af029dbc675c591737f989333f54062c4f835f3",
+      "sha": "ec1383d7978e75ae8134b6e76a2ea38b3d2ed32f",
       "paths": [],
       "truncated": false
     },
@@ -1634,7 +1643,7 @@
       "branch": "main",
       "description": "C++17 spectral water renderer · silver, shoal and amber",
       "archived": false,
-      "sha": "d626b7d4d30804b703df11626305c06643eed1c2",
+      "sha": "5784598206a1307ebe469cc3bd379c68152e1401",
       "paths": [],
       "truncated": false
     },
@@ -1810,7 +1819,7 @@
       "branch": "main",
       "description": null,
       "archived": false,
-      "sha": "354a5e0359e3f8c51adab53a69f61845d9103cc8",
+      "sha": "3b3bb95ebcd4929b670fde39fba6686714390e66",
       "paths": [],
       "truncated": false
     },
@@ -2228,7 +2237,7 @@
       "branch": "main",
       "description": "漫游郑大 · 在郑州大学主楼与镜池之间步行、飞行，挑战穿越航线。A fan-made WebGL campus game.",
       "archived": false,
-      "sha": "88bbbd5a004ca9879d60b7786e2b89cb70d1da2a",
+      "sha": "fcb49be74b04e11cd920dcc3b18c121d543d57b0",
       "paths": [],
       "truncated": false
     }
