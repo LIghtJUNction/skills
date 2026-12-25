@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "checked_at": "2026-12-24T02:27:48.188923+00:00",
+  "checked_at": "2026-12-25T02:28:03.625630+00:00",
   "repositories": [
     {
       "repo": "LIghtJUNction/.github",
@@ -556,7 +556,7 @@
       "branch": "main",
       "description": "Public GitHub account metadata with incremental collection and sparse JSON search; no scores or rankings.",
       "archived": false,
-      "sha": "5b66637c8c5a0d556cc8c1f09303bbe52c7bf7fb",
+      "sha": "f0a6ce8e28b5ae6688474c77f96533f45ca130de",
       "paths": [],
       "truncated": false
     },
@@ -837,7 +837,7 @@
       "branch": "main",
       "description": "LIghtJUNction 的开源项目目录 · Searchable GitHub project index for Rust, Linux, Android, AI and game modding.",
       "archived": false,
-      "sha": "8059c3ac4d99cc1df2b70a60ec4054e64770b240",
+      "sha": "27d4471d8d1b0cdd5867f6a5bc70b6f8a6b6ea71",
       "paths": [],
       "truncated": false
     },
@@ -1046,7 +1046,7 @@
       "branch": "main",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "archived": false,
-      "sha": "d61ba85a09ac9ac086a9b386bf57b1adff51ba60",
+      "sha": "6ddc3d393a5f2ce746a631287fddc426350a5929",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1062,7 +1062,7 @@
       "branch": "main",
       "description": "MagicNet Android implementation source, pinned by the MagicNet recipe repository.",
       "archived": false,
-      "sha": "34243a1ff487983aefcf6658903ba629aea37cb1",
+      "sha": "8214adfa894ddee268722c748dca8402bf1901aa",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1193,7 +1193,7 @@
       "branch": "main",
       "description": "Account, OAuth, resource access, and traffic billing service for SSMCP (MITNC-1.0)",
       "archived": false,
-      "sha": "623ab61faf5a51f98b13f99d2468755e9a08b36b",
+      "sha": "c55dfdc7cb90a940194f52041af901e522326616",
       "paths": [],
       "truncated": false
     },
@@ -1431,7 +1431,7 @@
       "branch": "main",
       "description": "Project Z integration workspace for coordinating Rust libraries and native apps, auditing Git dependencies and tracking downstream impact.",
       "archived": false,
-      "sha": "310d63c16318a1f5d7c06e66d89234b55134654a",
+      "sha": "0098ae3115852da5386222bb574c765829548899",
       "paths": [],
       "truncated": false
     },
@@ -1537,10 +1537,19 @@
       "branch": "main",
       "description": "Self-hostable Model Context Protocol (MCP) gateway and CLI for sharing selected files, commands and local MCP services across devices, with LAN file transfers and relay fallback.",
       "archived": false,
-      "sha": "6b43dcae76186eb384016c6783a2a6538523d1c5",
+      "sha": "ec42c39c8bbab57b95972cdc24af7837fd9fbf9a",
       "paths": [
         "skills/ssmcp/SKILL.md"
       ],
+      "truncated": false
+    },
+    {
+      "repo": "LIghtJUNction/ssmcp-android",
+      "branch": "main",
+      "description": "Android manager and non-root CLI service extension for SSMCP (Secure Sharing MCP)",
+      "archived": false,
+      "sha": "ad0e4f1d8a1a8fd9437b4f3c179cc32f7e8d8e90",
+      "paths": [],
       "truncated": false
     },
     {
@@ -1557,7 +1566,7 @@
       "branch": "main",
       "description": "Native Orca plugin for Secure Sharing MCP (SSMCP)",
       "archived": false,
-      "sha": "0fb311fad19380ea2664e1335dd044adb886ce4c",
+      "sha": "b7f06ae28f1e6c9e38368c2c4758268850d3cbde",
       "paths": [],
       "truncated": false
     },
@@ -1575,7 +1584,7 @@
       "branch": "main",
       "description": "Windows desktop client for SSMCP with a bundled CLI",
       "archived": false,
-      "sha": "398f85704681c43db58e6f8d9f870b77a58c000b",
+      "sha": "02f3ffcbed907bf8bdec121b5123fafb90bc44df",
       "paths": [],
       "truncated": false
     },
@@ -1584,7 +1593,7 @@
       "branch": "main",
       "description": "Self-host a private SSMCP receiver on Cloudflare Workers",
       "archived": false,
-      "sha": "e5ae3585b9958266098ae5c81eb42ce54cd735c3",
+      "sha": "4f996e67ad5ec28db34ae323c3b4b081baf9d553",
       "paths": [],
       "truncated": false
     },
@@ -1999,7 +2008,7 @@
       "branch": "main",
       "description": null,
       "archived": false,
-      "sha": "5c1b02256f0ed26dcba964dbabaed20f3e5b840d",
+      "sha": "10c9ab49329eac8810105f3c337f49d729b849b5",
       "paths": [],
       "truncated": false
     },
