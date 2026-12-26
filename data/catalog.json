@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "checked_at": "2026-12-25T02:28:03.625630+00:00",
+  "checked_at": "2026-12-26T02:27:07.186569+00:00",
   "repositories": [
     {
       "repo": "LIghtJUNction/.github",
@@ -556,7 +556,7 @@
       "branch": "main",
       "description": "Public GitHub account metadata with incremental collection and sparse JSON search; no scores or rankings.",
       "archived": false,
-      "sha": "f0a6ce8e28b5ae6688474c77f96533f45ca130de",
+      "sha": "100e5e06428fca681422c2068718fc6842ad5502",
       "paths": [],
       "truncated": false
     },
@@ -713,7 +713,7 @@
       "branch": "master",
       "description": "FoldMind: Adaptive-Depth Looped Transformer + Load-Execute-Store Neural CPU + LZ77/SharedBasis/zstd Compression",
       "archived": false,
-      "sha": "1a98b4c31643dc0a8c3188aa5ba09ae9958c84b8",
+      "sha": "06a38c45b3095c2842e9a9fe604aa32c42b969b6",
       "paths": [],
       "truncated": false
     },
@@ -745,7 +745,7 @@
       "branch": "main",
       "description": "Lightweight Git-backed Markdown forum with a Go writer and static GitHub Pages reader",
       "archived": false,
-      "sha": "949714bb7eb64e35dc839f367afbeded1e82e4bf",
+      "sha": "932e5fba81d10ae141c84b5b1ae8bcd9693f6f27",
       "paths": [],
       "truncated": false
     },
@@ -763,7 +763,7 @@
       "branch": "main",
       "description": "Human vs. AI Go, powered by WebMCP",
       "archived": false,
-      "sha": "e5dd4020ca3ee8966d266693a1a3391c69bf5ef3",
+      "sha": "ac5b3399f6165be566e1b11544f6ca1af87021e6",
       "paths": [],
       "truncated": false
     },
@@ -837,7 +837,7 @@
       "branch": "main",
       "description": "LIghtJUNction 的开源项目目录 · Searchable GitHub project index for Rust, Linux, Android, AI and game modding.",
       "archived": false,
-      "sha": "27d4471d8d1b0cdd5867f6a5bc70b6f8a6b6ea71",
+      "sha": "aa26f4ca79a5cb76046b62e423d48161140196e2",
       "paths": [],
       "truncated": false
     },
@@ -846,7 +846,7 @@
       "branch": "main",
       "description": "Laboratory Safety Management Information System",
       "archived": false,
-      "sha": "3558cd9c59723ae2d12c1cdb284f053b6f07ec3f",
+      "sha": "960771c0485e1795bf0e35c3fdaaf5a50e4fef4a",
       "paths": [],
       "truncated": false
     },
@@ -1046,7 +1046,7 @@
       "branch": "main",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "archived": false,
-      "sha": "6ddc3d393a5f2ce746a631287fddc426350a5929",
+      "sha": "0b649703fd2b6029a9861ba2e70d37ee4d2f8180",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1062,7 +1062,7 @@
       "branch": "main",
       "description": "MagicNet Android implementation source, pinned by the MagicNet recipe repository.",
       "archived": false,
-      "sha": "8214adfa894ddee268722c748dca8402bf1901aa",
+      "sha": "6362e737fcde98e8382bc6e775451004adfdbe91",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1182,7 +1182,7 @@
       "branch": "main",
       "description": "Community Linux DKMS drivers for MECHREVO (机械革命) laptops, based on TUXEDO drivers. See the model-by-model support table.",
       "archived": false,
-      "sha": "a3d6ea2daeffc6a7da2d246bb0a786cb48b53fcb",
+      "sha": "5735b2305ad3c4e5931dfac3c1f97e3483437e82",
       "paths": [
         "docs/skills/mechrevo-verification/SKILL.md"
       ],
@@ -1193,7 +1193,7 @@
       "branch": "main",
       "description": "Account, OAuth, resource access, and traffic billing service for SSMCP (MITNC-1.0)",
       "archived": false,
-      "sha": "c55dfdc7cb90a940194f52041af901e522326616",
+      "sha": "4e660f870318fd24eef6da4cd5edb38ac74114cc",
       "paths": [],
       "truncated": false
     },
@@ -1211,7 +1211,7 @@
       "branch": "main",
       "description": "VLESS + Reality + Hysteria2 + XTLS-Vision/xhttp",
       "archived": false,
-      "sha": "b3b00ba59c9481702f3e8928e86c3a04bff91323",
+      "sha": "8e17578dda92df470f13d54b3a07eab60788af5b",
       "paths": [],
       "truncated": false
     },
@@ -1315,7 +1315,7 @@
       "branch": "main",
       "description": "Token Not Included mods and developer tools: OniMcp, the onim modding CLI, multiplayer tooling and experimental simulation work.",
       "archived": false,
-      "sha": "2cfb7e06a96980658f3867dc6985e0b0cfdc4d0a",
+      "sha": "60e084f011a140a29e269aebc0112ab8c4982362",
       "paths": [
         ".agents/skills/bilibili-live-comments/SKILL.md",
         ".agents/skills/oni-dupe-status-check/SKILL.md",
@@ -1431,7 +1431,7 @@
       "branch": "main",
       "description": "Project Z integration workspace for coordinating Rust libraries and native apps, auditing Git dependencies and tracking downstream impact.",
       "archived": false,
-      "sha": "0098ae3115852da5386222bb574c765829548899",
+      "sha": "3d10de98ce63d59f0a0b0995255795a5559f00dd",
       "paths": [],
       "truncated": false
     },
@@ -1537,7 +1537,7 @@
       "branch": "main",
       "description": "Self-hostable Model Context Protocol (MCP) gateway and CLI for sharing selected files, commands and local MCP services across devices, with LAN file transfers and relay fallback.",
       "archived": false,
-      "sha": "ec42c39c8bbab57b95972cdc24af7837fd9fbf9a",
+      "sha": "70f09c4a11e68dae1cace73b37783f2adcfa9770",
       "paths": [
         "skills/ssmcp/SKILL.md"
       ],
@@ -1548,7 +1548,7 @@
       "branch": "main",
       "description": "Android manager and non-root CLI service extension for SSMCP (Secure Sharing MCP)",
       "archived": false,
-      "sha": "ad0e4f1d8a1a8fd9437b4f3c179cc32f7e8d8e90",
+      "sha": "b2c9b3bdfa760232a57555a176dc64ad0017eb01",
       "paths": [],
       "truncated": false
     },
@@ -1584,7 +1584,7 @@
       "branch": "main",
       "description": "Windows desktop client for SSMCP with a bundled CLI",
       "archived": false,
-      "sha": "02f3ffcbed907bf8bdec121b5123fafb90bc44df",
+      "sha": "c3ba85aff8d1aff1ca5fd6fd5390dc2d9bcf0c33",
       "paths": [],
       "truncated": false
     },
@@ -1593,7 +1593,7 @@
       "branch": "main",
       "description": "Self-host a private SSMCP receiver on Cloudflare Workers",
       "archived": false,
-      "sha": "4f996e67ad5ec28db34ae323c3b4b081baf9d553",
+      "sha": "44f02b64cfeb0187f2dc8a924f51c44edadff27f",
       "paths": [],
       "truncated": false
     },
@@ -2206,7 +2206,7 @@
       "branch": "main",
       "description": "Native multilingual composition application built on zinput and Project Z.",
       "archived": false,
-      "sha": "b57c538c6ffbd673edc2c47f7f05f6c3d438697e",
+      "sha": "6d7a5d1f4f8b1c45613e1634d49f3ecc2b1439ba",
       "paths": [],
       "truncated": false
     },
