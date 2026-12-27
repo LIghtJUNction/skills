@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "checked_at": "2026-12-26T02:27:07.186569+00:00",
+  "checked_at": "2026-12-27T02:28:11.123559+00:00",
   "repositories": [
     {
       "repo": "LIghtJUNction/.github",
@@ -17,6 +17,24 @@
       "description": "OnePlus Ace 5 PKG110 Android 16 kernel builder with pinned KernelSU-Next SUSFS integration and build evidence; not device tested",
       "archived": false,
       "sha": "e2840d54d8baa3a2f2f62d19eeaf5fd5c71c1607",
+      "paths": [],
+      "truncated": false
+    },
+    {
+      "repo": "LIghtJUNction/adel",
+      "branch": "main",
+      "description": "Arithmetic Tensor Geometry for linear-time neural architectures — conclusions, verification suite, C99/ARM64 NEON engine, and Lean 4 formal proofs.",
+      "archived": false,
+      "sha": "0a4c1486fe26cef58e628f6a4958ac8583fc778d",
+      "paths": [],
+      "truncated": false
+    },
+    {
+      "repo": "LIghtJUNction/adel-shi",
+      "branch": "main",
+      "description": "245.69 KiB 1.58-bit PRM-GRPO prosody-aware linear-time Chinese classical poetry generator (strict Ping-Ze, Pingshui/Xinyun dual rhyme, Python, CLI & WASM)",
+      "archived": false,
+      "sha": "c8e6b190056d4d25516f344d5c3b8269258c4a73",
       "paths": [],
       "truncated": false
     },
@@ -284,7 +302,7 @@
       "branch": "main",
       "description": "Rust 哔哩哔哩直播控制台，提供原生桌面、CLI、MCP 和 zuse 脚本入口。",
       "archived": false,
-      "sha": "d200e281783936c8e071db5163f7ecbbdfe7328e",
+      "sha": "5be12b93a7e081f7943c8110022e34bc0379c107",
       "paths": [],
       "truncated": false
     },
@@ -556,7 +574,7 @@
       "branch": "main",
       "description": "Public GitHub account metadata with incremental collection and sparse JSON search; no scores or rankings.",
       "archived": false,
-      "sha": "100e5e06428fca681422c2068718fc6842ad5502",
+      "sha": "29715cc2267499cec91aa328112172bd78c21543",
       "paths": [],
       "truncated": false
     },
@@ -837,7 +855,7 @@
       "branch": "main",
       "description": "LIghtJUNction 的开源项目目录 · Searchable GitHub project index for Rust, Linux, Android, AI and game modding.",
       "archived": false,
-      "sha": "aa26f4ca79a5cb76046b62e423d48161140196e2",
+      "sha": "cac201b85b5acea4408d4fa761b6e5f8bcb0961a",
       "paths": [],
       "truncated": false
     },
@@ -1046,7 +1064,7 @@
       "branch": "main",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "archived": false,
-      "sha": "0b649703fd2b6029a9861ba2e70d37ee4d2f8180",
+      "sha": "c7d8255d6c1ed71a1e2ad168a1c72f0713e8995f",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1062,7 +1080,7 @@
       "branch": "main",
       "description": "MagicNet Android implementation source, pinned by the MagicNet recipe repository.",
       "archived": false,
-      "sha": "6362e737fcde98e8382bc6e775451004adfdbe91",
+      "sha": "41ca4276d0f703f24da0876b6836294fdd573107",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1182,7 +1200,7 @@
       "branch": "main",
       "description": "Community Linux DKMS drivers for MECHREVO (机械革命) laptops, based on TUXEDO drivers. See the model-by-model support table.",
       "archived": false,
-      "sha": "5735b2305ad3c4e5931dfac3c1f97e3483437e82",
+      "sha": "52343b26fc3b913855f7d8ca4dbc83af7bfd48b7",
       "paths": [
         "docs/skills/mechrevo-verification/SKILL.md"
       ],
@@ -1193,7 +1211,7 @@
       "branch": "main",
       "description": "Account, OAuth, resource access, and traffic billing service for SSMCP (MITNC-1.0)",
       "archived": false,
-      "sha": "4e660f870318fd24eef6da4cd5edb38ac74114cc",
+      "sha": "33942916dc76a65814ab58e87c00c8750a7b88aa",
       "paths": [],
       "truncated": false
     },
@@ -1344,7 +1362,7 @@
       "branch": "main",
       "description": "Bridge AI harness API requests to an MCP client",
       "archived": false,
-      "sha": "2994bfc2250faab8e43ae193c234b1d6da906b3e",
+      "sha": "5b13039c42193f219b7ca7479e83715cbf944c30",
       "paths": [],
       "truncated": false
     },
@@ -1431,7 +1449,7 @@
       "branch": "main",
       "description": "Project Z integration workspace for coordinating Rust libraries and native apps, auditing Git dependencies and tracking downstream impact.",
       "archived": false,
-      "sha": "3d10de98ce63d59f0a0b0995255795a5559f00dd",
+      "sha": "2752df64786e65c5a58cfa55e572c317b5c6d35c",
       "paths": [],
       "truncated": false
     },
@@ -1537,7 +1555,7 @@
       "branch": "main",
       "description": "Self-hostable Model Context Protocol (MCP) gateway and CLI for sharing selected files, commands and local MCP services across devices, with LAN file transfers and relay fallback.",
       "archived": false,
-      "sha": "70f09c4a11e68dae1cace73b37783f2adcfa9770",
+      "sha": "302df5cf021c0919717ca8c0abfdbec0bb6124f2",
       "paths": [
         "skills/ssmcp/SKILL.md"
       ],
@@ -1548,7 +1566,7 @@
       "branch": "main",
       "description": "Android manager and non-root CLI service extension for SSMCP (Secure Sharing MCP)",
       "archived": false,
-      "sha": "b2c9b3bdfa760232a57555a176dc64ad0017eb01",
+      "sha": "0783da446842434eff723a86222f021445902f78",
       "paths": [],
       "truncated": false
     },
@@ -1584,7 +1602,7 @@
       "branch": "main",
       "description": "Windows desktop client for SSMCP with a bundled CLI",
       "archived": false,
-      "sha": "c3ba85aff8d1aff1ca5fd6fd5390dc2d9bcf0c33",
+      "sha": "25316793f6ad2dfc35657fef415adf5281e15c29",
       "paths": [],
       "truncated": false
     },
@@ -1593,7 +1611,7 @@
       "branch": "main",
       "description": "Self-host a private SSMCP receiver on Cloudflare Workers",
       "archived": false,
-      "sha": "44f02b64cfeb0187f2dc8a924f51c44edadff27f",
+      "sha": "9b140ce82cb1dd4f7e27b70756a998593d26459f",
       "paths": [],
       "truncated": false
     },
@@ -1882,7 +1900,7 @@
       "branch": "main",
       "description": "Compact Linux-native AI gateway powered by zcall and zplugin",
       "archived": false,
-      "sha": "e9ad9bd7e8b79ea3437ad91306b55678b844c7d4",
+      "sha": "8d1c194d991d2edb468d59e9e21f114adaa0f2d3",
       "paths": [],
       "truncated": false
     },
@@ -1900,7 +1918,7 @@
       "branch": "main",
       "description": "AI-native messaging workspace built with zgpui, zplugin and unified MCP interfaces",
       "archived": false,
-      "sha": "88ad979283e314f2b7986a53248a167143b46163",
+      "sha": "12b6421f540dfc5aed25802ef7589bafd1ad164a",
       "paths": [],
       "truncated": false
     },
@@ -2071,7 +2089,7 @@
       "branch": "main",
       "description": null,
       "archived": false,
-      "sha": "922983be3aaebc86e3287b5f0be7d9b4af102942",
+      "sha": "8f284db0b0c501b1b6c7d2bfe115b521c2a82464",
       "paths": [],
       "truncated": false
     },
@@ -2125,7 +2143,7 @@
       "branch": "main",
       "description": "Independent Rust async runtime with bounded tasks, timers and reproducible benchmarks",
       "archived": false,
-      "sha": "f23515bc5f1fcb9ebfdd5491d0c2fa9717ac5959",
+      "sha": "5729e53d295ffe64183f34bc06467d5daa107090",
       "paths": [],
       "truncated": false
     },
@@ -2170,7 +2188,7 @@
       "branch": "main",
       "description": "Bounded no_std terminal screen, scrollback and VT protocol state",
       "archived": false,
-      "sha": "39b40c33b1a31ddaf0da167e522f80e2e211bff2",
+      "sha": "90b0cf5946477aaa1b8e95f8b76f862d86e36df9",
       "paths": [],
       "truncated": false
     },
@@ -2206,7 +2224,7 @@
       "branch": "main",
       "description": "Native multilingual composition application built on zinput and Project Z.",
       "archived": false,
-      "sha": "6d7a5d1f4f8b1c45613e1634d49f3ecc2b1439ba",
+      "sha": "9b6dd1a71f71230cbf8e7ac7017075549ddf94f1",
       "paths": [],
       "truncated": false
     },
@@ -2215,7 +2233,7 @@
       "branch": "main",
       "description": "Programmable desktop automation for AI agents. A computer-use shell, Rust library and MCP server with window and browser backends.",
       "archived": false,
-      "sha": "31e21fcea167d36061630d303a29190f30a3561f",
+      "sha": "4cde1f4ff859bcfa9ad54992128db51014cccd2c",
       "paths": [
         "skills/zuse-find-package/SKILL.md",
         "skills/zuse-publish-package/SKILL.md",
