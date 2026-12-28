@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "checked_at": "2026-12-27T02:28:11.123559+00:00",
+  "checked_at": "2026-12-28T02:29:15.265360+00:00",
   "repositories": [
     {
       "repo": "LIghtJUNction/.github",
@@ -25,7 +25,25 @@
       "branch": "main",
       "description": "Arithmetic Tensor Geometry for linear-time neural architectures — conclusions, verification suite, C99/ARM64 NEON engine, and Lean 4 formal proofs.",
       "archived": false,
-      "sha": "0a4c1486fe26cef58e628f6a4958ac8583fc778d",
+      "sha": "45227321f2e6881167667d2f0e957dc0ec1ccabf",
+      "paths": [],
+      "truncated": false
+    },
+    {
+      "repo": "LIghtJUNction/adel-hua",
+      "branch": "main",
+      "description": "470.49 KiB 1.58-bit Wavelet-Isometric Rectified Flow image generator & editor (2-4 step generation, mask inpainting, exact ODE flow inversion, CLI, Python & 22.7 KiB WASM Studio)",
+      "archived": true,
+      "sha": "30bd44760b692ed1442ec27e5e54d56f2586e2d2",
+      "paths": [],
+      "truncated": false
+    },
+    {
+      "repo": "LIghtJUNction/adel-mke-weights",
+      "branch": "main",
+      "description": "Q4_G32 sharded weights for Adel MKE Pure Adel-DH (24L, 0 Attention, 0 KV-Cache) browser WASM demo",
+      "archived": false,
+      "sha": "1667f9db7a247b79a457c8ccdec7ad8b87bd8356",
       "paths": [],
       "truncated": false
     },
@@ -34,7 +52,7 @@
       "branch": "main",
       "description": "245.69 KiB 1.58-bit PRM-GRPO prosody-aware linear-time Chinese classical poetry generator (strict Ping-Ze, Pingshui/Xinyun dual rhyme, Python, CLI & WASM)",
       "archived": false,
-      "sha": "c8e6b190056d4d25516f344d5c3b8269258c4a73",
+      "sha": "c4992084e51af4c3730e6a7efe3260ccf44f530a",
       "paths": [],
       "truncated": false
     },
@@ -574,7 +592,7 @@
       "branch": "main",
       "description": "Public GitHub account metadata with incremental collection and sparse JSON search; no scores or rankings.",
       "archived": false,
-      "sha": "29715cc2267499cec91aa328112172bd78c21543",
+      "sha": "ef9fc2db8b52eddabc4c8ebeec50bfb338165423",
       "paths": [],
       "truncated": false
     },
@@ -855,7 +873,7 @@
       "branch": "main",
       "description": "LIghtJUNction 的开源项目目录 · Searchable GitHub project index for Rust, Linux, Android, AI and game modding.",
       "archived": false,
-      "sha": "cac201b85b5acea4408d4fa761b6e5f8bcb0961a",
+      "sha": "291eb5970ff9eb2255c0a96b17524817ae80559e",
       "paths": [],
       "truncated": false
     },
@@ -1064,7 +1082,7 @@
       "branch": "main",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "archived": false,
-      "sha": "c7d8255d6c1ed71a1e2ad168a1c72f0713e8995f",
+      "sha": "12291436dfb89b9ab72a7efad63ca4b2b47879c2",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1080,7 +1098,7 @@
       "branch": "main",
       "description": "MagicNet Android implementation source, pinned by the MagicNet recipe repository.",
       "archived": false,
-      "sha": "41ca4276d0f703f24da0876b6836294fdd573107",
+      "sha": "01fa8f229aaa32b26e975c4938afe7fa9674a9ef",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1200,7 +1218,7 @@
       "branch": "main",
       "description": "Community Linux DKMS drivers for MECHREVO (机械革命) laptops, based on TUXEDO drivers. See the model-by-model support table.",
       "archived": false,
-      "sha": "52343b26fc3b913855f7d8ca4dbc83af7bfd48b7",
+      "sha": "81c047baa22a74205d6b966119a5cbd64f9bc702",
       "paths": [
         "docs/skills/mechrevo-verification/SKILL.md"
       ],
@@ -1449,7 +1467,7 @@
       "branch": "main",
       "description": "Project Z integration workspace for coordinating Rust libraries and native apps, auditing Git dependencies and tracking downstream impact.",
       "archived": false,
-      "sha": "2752df64786e65c5a58cfa55e572c317b5c6d35c",
+      "sha": "8ba14b52c6fc3d1346535fde34227185656ebff7",
       "paths": [],
       "truncated": false
     },
@@ -1555,7 +1573,7 @@
       "branch": "main",
       "description": "Self-hostable Model Context Protocol (MCP) gateway and CLI for sharing selected files, commands and local MCP services across devices, with LAN file transfers and relay fallback.",
       "archived": false,
-      "sha": "302df5cf021c0919717ca8c0abfdbec0bb6124f2",
+      "sha": "6f147b01faf5e4960e60aec615aa42848bb5a115",
       "paths": [
         "skills/ssmcp/SKILL.md"
       ],
@@ -1611,7 +1629,7 @@
       "branch": "main",
       "description": "Self-host a private SSMCP receiver on Cloudflare Workers",
       "archived": false,
-      "sha": "9b140ce82cb1dd4f7e27b70756a998593d26459f",
+      "sha": "bb4c4c7ec62b928071f741ef6754a43bcc17a591",
       "paths": [],
       "truncated": false
     },
