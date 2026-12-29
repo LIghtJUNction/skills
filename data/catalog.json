@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "checked_at": "2026-12-28T02:29:15.265360+00:00",
+  "checked_at": "2026-12-29T02:40:22.324004+00:00",
   "repositories": [
     {
       "repo": "LIghtJUNction/.github",
@@ -25,7 +25,7 @@
       "branch": "main",
       "description": "Arithmetic Tensor Geometry for linear-time neural architectures — conclusions, verification suite, C99/ARM64 NEON engine, and Lean 4 formal proofs.",
       "archived": false,
-      "sha": "45227321f2e6881167667d2f0e957dc0ec1ccabf",
+      "sha": "c7678d91d66ca31f28c3c9c06583eac7c15d60d4",
       "paths": [],
       "truncated": false
     },
@@ -592,7 +592,7 @@
       "branch": "main",
       "description": "Public GitHub account metadata with incremental collection and sparse JSON search; no scores or rankings.",
       "archived": false,
-      "sha": "ef9fc2db8b52eddabc4c8ebeec50bfb338165423",
+      "sha": "853f43cce9ccb45f6bcfa808ed7b74b69142002c",
       "paths": [],
       "truncated": false
     },
@@ -873,7 +873,7 @@
       "branch": "main",
       "description": "LIghtJUNction 的开源项目目录 · Searchable GitHub project index for Rust, Linux, Android, AI and game modding.",
       "archived": false,
-      "sha": "291eb5970ff9eb2255c0a96b17524817ae80559e",
+      "sha": "cb1ff2bb5c10f8d2c290552e94db73eee88ac959",
       "paths": [],
       "truncated": false
     },
@@ -1082,7 +1082,7 @@
       "branch": "main",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "archived": false,
-      "sha": "12291436dfb89b9ab72a7efad63ca4b2b47879c2",
+      "sha": "4ad3d3949391334e284c9bd56e63dead4a40032f",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1098,7 +1098,7 @@
       "branch": "main",
       "description": "MagicNet Android implementation source, pinned by the MagicNet recipe repository.",
       "archived": false,
-      "sha": "01fa8f229aaa32b26e975c4938afe7fa9674a9ef",
+      "sha": "55aeb115aef7c2229c2b4566cd126e3655324117",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1229,7 +1229,7 @@
       "branch": "main",
       "description": "Account, OAuth, resource access, and traffic billing service for SSMCP (MITNC-1.0)",
       "archived": false,
-      "sha": "33942916dc76a65814ab58e87c00c8750a7b88aa",
+      "sha": "266fa040d19260b01982013071ea74d1b32f527d",
       "paths": [],
       "truncated": false
     },
@@ -1467,7 +1467,7 @@
       "branch": "main",
       "description": "Project Z integration workspace for coordinating Rust libraries and native apps, auditing Git dependencies and tracking downstream impact.",
       "archived": false,
-      "sha": "8ba14b52c6fc3d1346535fde34227185656ebff7",
+      "sha": "c99044047f9785aceaddbe5e19c5e9e277f2d6cb",
       "paths": [],
       "truncated": false
     },
@@ -1573,7 +1573,7 @@
       "branch": "main",
       "description": "Self-hostable Model Context Protocol (MCP) gateway and CLI for sharing selected files, commands and local MCP services across devices, with LAN file transfers and relay fallback.",
       "archived": false,
-      "sha": "6f147b01faf5e4960e60aec615aa42848bb5a115",
+      "sha": "310cca100572abccce6211f3b2248aa241b54bad",
       "paths": [
         "skills/ssmcp/SKILL.md"
       ],
