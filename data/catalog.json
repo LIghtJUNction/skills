@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "checked_at": "2026-12-30T02:28:18.982057+00:00",
+  "checked_at": "2026-12-31T02:28:15.859767+00:00",
   "repositories": [
     {
       "repo": "LIghtJUNction/.github",
@@ -592,7 +592,7 @@
       "branch": "main",
       "description": "Public GitHub account metadata with incremental collection and sparse JSON search; no scores or rankings.",
       "archived": false,
-      "sha": "e33dbf464fd3e2829673109d813a19352ad98982",
+      "sha": "69f989948fd292e89689e6feb80bfdb667820b99",
       "paths": [],
       "truncated": false
     },
@@ -873,7 +873,7 @@
       "branch": "main",
       "description": "LIghtJUNction 的开源项目目录 · Searchable GitHub project index for Rust, Linux, Android, AI and game modding.",
       "archived": false,
-      "sha": "86e27edb84763d77f5fea64be51f991917f3667d",
+      "sha": "4f9c8b4451c5110198a6640874a347f439106ff3",
       "paths": [],
       "truncated": false
     },
@@ -1082,7 +1082,7 @@
       "branch": "main",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "archived": false,
-      "sha": "bb566a0178d27fdc7bae61529a60823ca647a654",
+      "sha": "f4345185f1231356061c0b6cd8906f704e50ed9a",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1098,7 +1098,7 @@
       "branch": "main",
       "description": "MagicNet Android implementation source, pinned by the MagicNet recipe repository.",
       "archived": false,
-      "sha": "3bf68a6057d2b63a3530de46b3111e95046f876c",
+      "sha": "fb0950bec3384c58f917ded17ed7de72645148cd",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1229,7 +1229,7 @@
       "branch": "main",
       "description": "Account, OAuth, resource access, and traffic billing service for SSMCP (MITNC-1.0)",
       "archived": false,
-      "sha": "8054bcbc22669c2f591fd57c6075713425c8ec7e",
+      "sha": "c13cd81308dca97d91b04783f5845a7344ea169a",
       "paths": [],
       "truncated": false
     },
@@ -1463,6 +1463,15 @@
       "truncated": false
     },
     {
+      "repo": "LIghtJUNction/primordia",
+      "branch": "main",
+      "description": "Primordia — Emergent pixel life sandbox game with zero hardcoded organisms, spontaneous cell membranes, self-replication, browser memory & shareable worlds.",
+      "archived": false,
+      "sha": "e6598be9795c48817ed746de118184b742531c4a",
+      "paths": [],
+      "truncated": false
+    },
+    {
       "repo": "LIghtJUNction/project-bees",
       "branch": "main",
       "description": "Best-Effort Extent-Same, a btrfs dedupe agent",
@@ -1582,7 +1591,7 @@
       "branch": "main",
       "description": "Self-hostable Model Context Protocol (MCP) gateway and CLI for sharing selected files, commands and local MCP services across devices, with LAN file transfers and relay fallback.",
       "archived": false,
-      "sha": "809c00cf59ea002ad5e57cb24fad9598d41168d3",
+      "sha": "8d5c2e7c25ab206812d244694eea103faee67ac3",
       "paths": [
         "skills/ssmcp/SKILL.md"
       ],
@@ -1593,7 +1602,7 @@
       "branch": "main",
       "description": "Android manager and non-root CLI service extension for SSMCP (Secure Sharing MCP)",
       "archived": false,
-      "sha": "0783da446842434eff723a86222f021445902f78",
+      "sha": "ff8ded97b739ee0ddba2e08a9bea94630b85df3e",
       "paths": [],
       "truncated": false
     },
@@ -1629,7 +1638,7 @@
       "branch": "main",
       "description": "Windows desktop client for SSMCP with a bundled CLI",
       "archived": false,
-      "sha": "7c18a87f349c782c6ca22ca56bee8ea2a5dc6e7f",
+      "sha": "3dd175c7f6bc7b89318073ef8a869422bf5a2ba4",
       "paths": [],
       "truncated": false
     },
@@ -1638,7 +1647,7 @@
       "branch": "main",
       "description": "Self-host a private SSMCP receiver on Cloudflare Workers",
       "archived": false,
-      "sha": "15ff17dd717c6f00142670ba5db87e27825aa0e4",
+      "sha": "6f6ff61f49a088579522a8067b90a885a4502d88",
       "paths": [],
       "truncated": false
     },
