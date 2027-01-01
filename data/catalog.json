@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "checked_at": "2026-12-31T02:28:15.859767+00:00",
+  "checked_at": "2027-01-01T02:28:49.476534+00:00",
   "repositories": [
     {
       "repo": "LIghtJUNction/.github",
@@ -25,7 +25,7 @@
       "branch": "main",
       "description": "Arithmetic Tensor Geometry for linear-time neural architectures — conclusions, verification suite, C99/ARM64 NEON engine, and Lean 4 formal proofs.",
       "archived": false,
-      "sha": "e21fbff518be14821e21c08a4d73122e98532ee8",
+      "sha": "76bb1684ed4505965f542c34743c18f6e39a775e",
       "paths": [],
       "truncated": false
     },
@@ -52,7 +52,7 @@
       "branch": "main",
       "description": "245.69 KiB 1.58-bit PRM-GRPO prosody-aware linear-time Chinese classical poetry generator (strict Ping-Ze, Pingshui/Xinyun dual rhyme, Python, CLI & WASM)",
       "archived": false,
-      "sha": "c4992084e51af4c3730e6a7efe3260ccf44f530a",
+      "sha": "917debdf163eac7f3ec0b36dfa4634ab6acf059a",
       "paths": [],
       "truncated": false
     },
@@ -592,7 +592,7 @@
       "branch": "main",
       "description": "Public GitHub account metadata with incremental collection and sparse JSON search; no scores or rankings.",
       "archived": false,
-      "sha": "69f989948fd292e89689e6feb80bfdb667820b99",
+      "sha": "123bcb97a6bb19eb68017facd5faf0753439621f",
       "paths": [],
       "truncated": false
     },
@@ -873,7 +873,7 @@
       "branch": "main",
       "description": "LIghtJUNction 的开源项目目录 · Searchable GitHub project index for Rust, Linux, Android, AI and game modding.",
       "archived": false,
-      "sha": "4f9c8b4451c5110198a6640874a347f439106ff3",
+      "sha": "b332181397ace0a1f5223facbfd2f5bd805da0d1",
       "paths": [],
       "truncated": false
     },
@@ -1082,7 +1082,7 @@
       "branch": "main",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "archived": false,
-      "sha": "f4345185f1231356061c0b6cd8906f704e50ed9a",
+      "sha": "b0675ba3f71379fede5e1f96ed7bcce2e39ee9db",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1098,7 +1098,7 @@
       "branch": "main",
       "description": "MagicNet Android implementation source, pinned by the MagicNet recipe repository.",
       "archived": false,
-      "sha": "fb0950bec3384c58f917ded17ed7de72645148cd",
+      "sha": "1ca799f969c5452c9deeda0f67ca292acce77b76",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1467,7 +1467,7 @@
       "branch": "main",
       "description": "Primordia — Emergent pixel life sandbox game with zero hardcoded organisms, spontaneous cell membranes, self-replication, browser memory & shareable worlds.",
       "archived": false,
-      "sha": "e6598be9795c48817ed746de118184b742531c4a",
+      "sha": "31145e34a77a7c03cf2a77837b04b4114c00798d",
       "paths": [],
       "truncated": false
     },
@@ -1591,7 +1591,7 @@
       "branch": "main",
       "description": "Self-hostable Model Context Protocol (MCP) gateway and CLI for sharing selected files, commands and local MCP services across devices, with LAN file transfers and relay fallback.",
       "archived": false,
-      "sha": "8d5c2e7c25ab206812d244694eea103faee67ac3",
+      "sha": "88592fe31d67b8e0b818ce0dcf8544c27fac3741",
       "paths": [
         "skills/ssmcp/SKILL.md"
       ],
