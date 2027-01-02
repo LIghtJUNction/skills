@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "checked_at": "2027-01-01T02:28:49.476534+00:00",
+  "checked_at": "2027-01-02T02:27:56.195656+00:00",
   "repositories": [
     {
       "repo": "LIghtJUNction/.github",
@@ -592,7 +592,7 @@
       "branch": "main",
       "description": "Public GitHub account metadata with incremental collection and sparse JSON search; no scores or rankings.",
       "archived": false,
-      "sha": "123bcb97a6bb19eb68017facd5faf0753439621f",
+      "sha": "a6b3715c2ad3f0cf5757cbd38c65728523bd13ef",
       "paths": [],
       "truncated": false
     },
@@ -873,7 +873,7 @@
       "branch": "main",
       "description": "LIghtJUNction 的开源项目目录 · Searchable GitHub project index for Rust, Linux, Android, AI and game modding.",
       "archived": false,
-      "sha": "b332181397ace0a1f5223facbfd2f5bd805da0d1",
+      "sha": "8cc8f825a7bf185ac3e56a8099f6c3ab4f2bc8af",
       "paths": [],
       "truncated": false
     },
@@ -1082,7 +1082,7 @@
       "branch": "main",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "archived": false,
-      "sha": "b0675ba3f71379fede5e1f96ed7bcce2e39ee9db",
+      "sha": "6ba285284dfb2c8074d83be5a8e6752a03c43964",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1098,7 +1098,7 @@
       "branch": "main",
       "description": "MagicNet Android implementation source, pinned by the MagicNet recipe repository.",
       "archived": false,
-      "sha": "1ca799f969c5452c9deeda0f67ca292acce77b76",
+      "sha": "d9736007fe1a1daa82715312f219b7a74380f160",
       "paths": [
         ".agents/skills/android-cli/SKILL.md",
         ".agents/skills/kamfw/SKILL.md",
@@ -1252,6 +1252,15 @@
       "truncated": false
     },
     {
+      "repo": "LIghtJUNction/monad-2.5d",
+      "branch": "main",
+      "description": "MONAD · 灵裂 — 2.5D Pheromone-Driven Evolutionary RL & Artificial Life Sandbox",
+      "archived": false,
+      "sha": "01cad3d8c3f04ea29893a155f8cc632f4ed5c42d",
+      "paths": [],
+      "truncated": false
+    },
+    {
       "repo": "LIghtJUNction/motion-skills",
       "branch": "main",
       "description": "Reusable motion design skills, editable templates, and a deterministic film studio.",
@@ -1336,6 +1345,15 @@
       "truncated": false
     },
     {
+      "repo": "LIghtJUNction/oni-token-map",
+      "branch": "main",
+      "description": "Strict 1-to-1 Oxygen Not Included (ONI) Wiki Item <-> Single BPE Token mapping table (o200k_base & cl100k_base) with queryable CLI, Python API, wiki descriptions & gameplay tips.",
+      "archived": false,
+      "sha": "cd124445da1401ea930845045a6018de50e7bffd",
+      "paths": [],
+      "truncated": false
+    },
+    {
       "repo": "LIghtJUNction/OniHarness",
       "branch": "main",
       "description": "Headless test harness for Oxygen Not Included mods: real native simulation, isolated C# tests, no game launch",
@@ -1351,7 +1369,7 @@
       "branch": "main",
       "description": "Token Not Included mods and developer tools: OniMcp, the onim modding CLI, multiplayer tooling and experimental simulation work.",
       "archived": false,
-      "sha": "60e084f011a140a29e269aebc0112ab8c4982362",
+      "sha": "1c6253c5c68a057fca96535ad4ce5f5d74590eaf",
       "paths": [
         ".agents/skills/bilibili-live-comments/SKILL.md",
         ".agents/skills/oni-dupe-status-check/SKILL.md",
@@ -1591,7 +1609,7 @@
       "branch": "main",
       "description": "Self-hostable Model Context Protocol (MCP) gateway and CLI for sharing selected files, commands and local MCP services across devices, with LAN file transfers and relay fallback.",
       "archived": false,
-      "sha": "88592fe31d67b8e0b818ce0dcf8544c27fac3741",
+      "sha": "f62e71be67df0428a6bf1a264538d58f424d07b0",
       "paths": [
         "skills/ssmcp/SKILL.md"
       ],
